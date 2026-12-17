@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 200" fill="none">
+  <!-- Soft Warm Organic Backdrop Halo -->
+  <ellipse cx="130" cy="108" rx="92" ry="72" fill="#EAE0CE" opacity="0.72"/>
+  <ellipse cx="130" cy="168" rx="90" ry="11" fill="#D8CAB2" opacity="0.55"/>
+
+  <!-- Bilateral Route Arc (Madagascar to Malaysia) -->
+  <path d="M62 56 Q134 18 206 58" stroke="#C8A464" stroke-width="2" stroke-dasharray="4 4" stroke-linecap="round"/>
+  <circle cx="62" cy="56" r="5" fill="#96452E" stroke="#FAF6F0" stroke-width="1.8"/>
+  <circle cx="206" cy="58" r="5" fill="#243220" stroke="#FAF6F0" stroke-width="1.8"/>
+
+  <!-- Ocean Cargo Vessel (Background Right) -->
+  <!-- Ship Hull -->
+  <path d="M118 124 L224 124 L214 144 L126 144 Z" fill="#243220" stroke="#182216" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M123 136 H218" stroke="#96452E" stroke-width="3.5"/>
+  <!-- Cargo Containers -->
+  <rect x="136" y="106" width="24" height="18" rx="1.5" fill="#96452E" stroke="#583B2A" stroke-width="1.5"/>
+  <rect x="162" y="106" width="24" height="18" rx="1.5" fill="#C8A464" stroke="#583B2A" stroke-width="1.5"/>
+  <rect x="148" y="92" width="24" height="14" rx="1.5" fill="#363F32" stroke="#182216" stroke-width="1.5"/>
+  <!-- Bridge / Cabin -->
+  <path d="M190 124 V92 H208 V100 H212 V124 Z" fill="#FAF6F0" stroke="#583B2A" stroke-width="1.8" stroke-linejoin="round"/>
+  <rect x="195" y="97" width="8" height="5" rx="1" fill="#243220"/>
+  <rect x="196" y="84" width="6" height="8" rx="1" fill="#96452E"/>
+
+  <!-- Stylized Ocean Waves -->
+  <path d="M108 148 Q126 141 144 148 T180 148 T216 148 T234 146" stroke="#363F32" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
+  <path d="M118 156 Q136 150 154 156 T190 156 T226 156" stroke="#C8A464" stroke-width="1.8" stroke-linecap="round" opacity="0.7"/>
+
+  <!-- Export-Ready Woven Jute Coffee Sack (Foreground Left) -->
+  <path d="M56 76 C46 84 40 112 42 148 C43 158 50 164 60 164 L106 164 C116 164 123 158 124 148 C126 112 120 84 110 76 Z" fill="#C7AD8C" stroke="#583B2A" stroke-width="2.2" stroke-linejoin="round"/>
+  <!-- Sack Neck & Rope Tie -->
+  <path d="M62 76 L56 64 C66 68 78 68 83 68 C88 68 100 68 110 64 L104 76 Z" fill="#B5936B" stroke="#583B2A" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="57" y="74" width="52" height="6" rx="3" fill="#96452E" stroke="#583B2A" stroke-width="1.6"/>
+  <!-- Subtle Woven Texture -->
+  <path d="M52 148 H114 M54 156 H112" stroke="#583B2A" stroke-width="1.1" opacity="0.35"/>
+
+  <!-- Botanical Coffee Stamp on Jute Sack -->
+  <circle cx="83" cy="116" r="20" fill="#FAF6F0" opacity="0.65" stroke="#243220" stroke-width="1.4" stroke-dasharray="3 2"/>
+  <path d="M83 104 C75 111 75 121 83 128 C91 121 91 111 83 104 Z" fill="#243220"/>
+  <path d="M83 106 C81 113 85 120 83 126" stroke="#C8A464" stroke-width="1.4" stroke-linecap="round"/>
+
+  <!-- Two Accent Green Robusta Beans Beside Sack -->
+  <ellipse cx="44" cy="162" rx="6.5" ry="4.2" transform="rotate(-18 44 162)" fill="#7E8D6A" stroke="#243220" stroke-width="1.2"/>
+  <ellipse cx="122" cy="164" rx="6" ry="3.8" transform="rotate(14 122 164)" fill="#A4AA91" stroke="#243220" stroke-width="1.2"/>
+</svg>

@@ -1,0 +1,867 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Madagascar's Coffee Story | MADECAF Journal</title>
+  <meta name="description"
+    content="Madagascar's Coffee Story: From colonial trade to a changing agricultural heritage. An editorial feature in the MADECAF Journal.">
+  <meta name="author" content="MADECAF">
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23114228'/%3E%3Cpath d='M16 6C11 11 9 16 11 22C14 21 19 18 21 13C22 10 20 7 16 6Z' fill='%23F6F2EA'/%3E%3Cpath d='M11 22C14 17 19 13 24 11' stroke='%23114228' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Space+Grotesk:wght@500;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css?v=7">
+  <link rel="stylesheet" href="assets/css/journal-article.css?v=2">
+</head>
+
+<body class="bg-parchment text-botanical">
+  <!-- Sticky Glassmorphic Navigation -->
+  <header class="navbar-wrapper" id="mainHeader">
+    <nav class="navbar container" aria-label="Main Navigation">
+      <!-- Brand Logo -->
+      <a href="index.html" class="brand-logo" aria-label="MADECAF Home">
+        <div class="logo-mark" aria-hidden="true">
+          <img src="assets/images/logo-madecaf.png" alt="MADECAF Logo" class="brand-logo-img">
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">MADECAF</span>
+          <span class="brand-sub">MADAGASCAR</span>
+        </div>
+      </a>
+
+      <!-- Desktop & Mobile Nav Links -->
+      <ul class="nav-links" id="primaryNav">
+        <li class="nav-item-dropdown" id="navAboutDropdown">
+          <button type="button" class="nav-link nav-dropdown-trigger" aria-expanded="false" aria-haspopup="true"
+            aria-controls="navAboutMenu">
+            <span>About Us</span>
+            <svg class="nav-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="4 6 8 10 12 6"></polyline>
+            </svg>
+          </button>
+          <ul class="nav-dropdown-menu" id="navAboutMenu" role="menu">
+            <li role="none"><a href="our-story.html" class="nav-dropdown-link" role="menuitem">Our Story</a></li>
+            <li role="none"><a href="why-madagascar.html" class="nav-dropdown-link" role="menuitem">Why Madagascar?</a>
+            </li>
+            <li role="none"><a href="journal.html" class="nav-dropdown-link" role="menuitem">MADECAF Journal</a></li>
+          </ul>
+        </li>
+        <li class="nav-item-dropdown" id="navProductsDropdown">
+          <button type="button" class="nav-link nav-dropdown-trigger" aria-expanded="false" aria-haspopup="true"
+            aria-controls="navProductsMenu">
+            <span>Products &amp; Services</span>
+            <svg class="nav-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="4 6 8 10 12 6"></polyline>
+            </svg>
+          </button>
+          <ul class="nav-dropdown-menu" id="navProductsMenu" role="menu">
+            <li role="none"><a href="index.html#catalogue" class="nav-dropdown-link" role="menuitem">Coffee Collection</a></li>
+            <li role="none"><a href="index.html#embeddedMatchmaker" class="nav-dropdown-link" role="menuitem">Coffee
+                Matchmaker</a></li>
+            <li role="none"><a href="index.html#equipment" class="nav-dropdown-link" role="menuitem">Partner Equipment</a></li>
+          </ul>
+        </li>
+        <li><a href="index.html#model" class="nav-link">Value Chain</a></li>
+        <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <!-- Action Group -->
+      <div class="nav-actions">
+        <!-- Discreet Social Media Icons (Configure TikTok & LinkedIn URLs in data-social-url when available) -->
+        <div class="nav-social-group" aria-label="Social Media">
+          <a href="https://www.instagram.com/madecafmadagascar/" target="_blank" rel="noopener noreferrer"
+            class="nav-social-link" aria-label="MADECAF on Instagram" title="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+          </a>
+          <a href="#" data-social-platform="TikTok" data-social-url="" target="_blank" rel="noopener noreferrer"
+            class="nav-social-link social-icon-configurable" aria-label="MADECAF on TikTok (Coming soon)"
+            title="TikTok">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V8.94a6.33 6.33 0 0 0-.79-.05A6.34 6.34 0 0 0 3.15 15.2a6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.34-6.34V8.73a8.2 8.2 0 0 0 4.76 1.52V6.8a4.82 4.82 0 0 1-1-.11z" />
+            </svg>
+          </a>
+          <a href="#" data-social-platform="LinkedIn" data-social-url="" target="_blank" rel="noopener noreferrer"
+            class="nav-social-link social-icon-configurable" aria-label="MADECAF on LinkedIn (Coming soon)"
+            title="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+            </svg>
+          </a>
+        </div>
+
+        <!-- Currency Badge -->
+        <div class="currency-tag" title="Default Transaction Currency: Malaysian Ringgit">
+          <span class="currency-flag" aria-hidden="true">🇲🇾</span>
+          <span class="currency-code">RM (MYR)</span>
+        </div>
+
+        <!-- Mobile Menu Toggle -->
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+
+  <main id="mainContent">
+
+    <!-- 1. Compact Editorial Masthead (Balanced Text + Moderate Landscape Photo) -->
+    <section class="ed-masthead" aria-labelledby="articleTitle">
+      <div class="ed-wrap">
+        <div class="ed-topbar">
+          <a href="journal.html" class="ed-back">&larr; Back to MADECAF Journal</a>
+        </div>
+
+        <div class="ed-opener-grid">
+          <div>
+            <h1 class="ed-title" id="articleTitle">MADAGASCAR&rsquo;S COFFEE STORY</h1>
+            <p class="ed-subtitle">From colonial trade to a changing agricultural heritage</p>
+            <div class="ed-rule" aria-hidden="true"></div>
+            <p class="ed-lead">
+              A story of cultivation, ambition, competition and change told through one of Madagascar&rsquo;s most
+              important agricultural crops.
+            </p>
+          </div>
+
+          <figure class="ed-figure">
+            <div class="ed-img-box ed-opener-img">
+              <img src="assets/images/journal/story-01-highlands-bw.jpg"
+                alt="Editorial monochrome view of misty Madagascar eastern highlands and small coffee groves">
+            </div>
+            <figcaption class="ed-figcaption">Misty eastern highlands and terraced valleys of Madagascar. <em>(Editorial illustration)</em></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. 1870s — BEFORE THE EXPORT BOOM (Offset Moderate Photo Left + Drop-Cap Prose Right) -->
+    <section class="ed-band ed-band-white" aria-labelledby="sec1870s">
+      <div class="ed-wrap">
+        <div class="ed-split-1870s">
+          <figure class="ed-figure">
+            <div class="ed-img-box ed-photo-1870s ed-doc-bw">
+              <img src="assets/images/journal/commons-coffee_madagascar-1.jpg"
+                alt="Documentary photograph of coffee trees growing on rural hillsides in Madagascar" loading="lazy">
+            </div>
+            <figcaption class="ed-figcaption">Coffee trees in rural Madagascar, where early cultivation took root before the export boom. <em>(Documentary photo, Wikimedia Commons)</em></figcaption>
+          </figure>
+
+          <div>
+            <span class="ed-eyebrow">BEFORE THE EXPORT BOOM &middot; 1870s</span>
+            <h2 class="ed-heading" id="sec1870s">Coffee was already part of the island&rsquo;s story</h2>
+            <div class="ed-prose">
+              <p class="ed-dropcap">Madagascar&rsquo;s coffee history began before French colonial rule.</p>
+              <p>
+                By the 1870s, coffee cultivation had gained importance in parts of the island, including the Central
+                Highlands. Along the eastern coast, coffee also became part of local agricultural life. Farmers
+                gradually adopted the crop, while connections with neighbouring islands helped shape its development.
+              </p>
+              <p>
+                At this stage, coffee had not yet become the major export business it would later be. But the
+                foundations of an important agricultural industry were already taking shape.
+              </p>
+            </div>
+            <p class="ed-keyline">A history that began before the export market.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. 1895 — A NEW COLONIAL ECONOMY (Typographic Spread + Deep Botanical Green Historical Sidebar) -->
+    <section class="ed-band ed-band-ivory" aria-labelledby="sec1895">
+      <div class="ed-wrap">
+        <div class="ed-spread-1895">
+          <div>
+            <span class="ed-eyebrow">1895: A NEW COLONIAL ECONOMY</span>
+            <h2 class="ed-heading" id="sec1895">When agriculture became a commercial priority</h2>
+            <div class="ed-prose">
+              <p>The French conquest of Madagascar in 1895 brought a new economic direction to the island.</p>
+              <p>
+                Colonial authorities increasingly encouraged crops intended for export. Coffee became part of this
+                strategy, alongside other agricultural products. European settlers established plantations, and
+                agricultural policies helped expand production.
+              </p>
+              <p>
+                But the colonial coffee economy was not controlled by one group alone. Malagasy farmers also cultivated
+                coffee, gradually becoming important producers and competitors in the market.
+              </p>
+            </div>
+          </div>
+
+          <aside class="ed-sidebar-note" aria-label="Historical Context 1895">
+            <span class="ed-sidebar-year">1895</span>
+            <figure class="ed-stamp-figure">
+              <div class="ed-stamp-mat">
+                <img src="assets/images/journal/archive-madagascar-stamp.jpg"
+                  alt="Colonial-era French Madagascar 20F postage stamp depicting Le Café" loading="lazy">
+              </div>
+              <figcaption class="ed-stamp-caption">Colonial-era &ldquo;Le Caf&eacute;&rdquo; 20F postage stamp, Madagascar. <em>(Wikimedia Commons)</em></figcaption>
+            </figure>
+            <p>
+              The expansion of coffee therefore involved more than planting trees. It transformed land use, commercial
+              relationships and the balance of power between different groups.
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. EARLY 1900s — THE RISE OF ROBUSTA (Prose Left + Offset Moderate Vertical Photo Right) -->
+    <section class="ed-band ed-band-white" aria-labelledby="sec1900s">
+      <div class="ed-wrap">
+        <div class="ed-split-1900s">
+          <div>
+            <span class="ed-eyebrow">THE EARLY 1900s</span>
+            <h2 class="ed-heading" id="sec1900s">The rise of Robusta</h2>
+            <div class="ed-prose">
+              <p>Madagascar&rsquo;s coffee industry also experienced a botanical change.</p>
+              <p>
+                Arabica cultivation had been affected by coffee leaf rust, a plant disease that damaged production.
+                Around 1900&ndash;1905, Canephora varieties, including Robusta and Kouilou, became increasingly
+                important.
+              </p>
+              <p>
+                Robusta developed particularly along the eastern coast, while other coffee-growing areas emerged in the
+                north and northwest.
+              </p>
+              <p>This shift helped shape the identity of Malagasy coffee for generations to come.</p>
+            </div>
+            <p class="ed-keyline">Robusta was becoming central to Madagascar&rsquo;s coffee economy.</p>
+          </div>
+
+          <figure class="ed-figure">
+            <div class="ed-img-box ed-photo-1900s">
+              <img src="assets/images/journal/story-02-plantation-bw.jpg"
+                alt="Editorial botanical study of shade-grown Robusta coffee branches and cherries" loading="lazy">
+            </div>
+            <figcaption class="ed-figcaption">Robusta branches and cherries cultivated under coastal shade canopy. <em>(Editorial illustration)</em></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. THE 1930s — EXPORT BOOM DATA SPREAD (Deep Coffee Brown Band, Large Graphic Figures) -->
+    <section class="ed-band ed-band-coffee" aria-labelledby="sec1930s">
+      <div class="ed-wrap">
+        <div class="ed-1930s-top">
+          <span class="ed-eyebrow ed-eyebrow-gold">THE 1930s &middot; INTERNATIONAL TRADE</span>
+          <h2 class="ed-heading" id="sec1930s">Madagascar enters the international coffee trade</h2>
+          <div class="ed-prose">
+            <p>During the 1930s, coffee became Madagascar&rsquo;s leading export product.</p>
+            <p>
+              French colonial policies helped encourage this growth. Tax advantages and export incentives supported the
+              expansion of coffee cultivation and helped Malagasy coffee gain access to the French market. The growth
+              was remarkable:
+            </p>
+          </div>
+        </div>
+
+        <div class="ed-stats-row" aria-label="Historical export volumes">
+          <div class="ed-stat-col">
+            <span class="ed-stat-year">1912 &middot; EXPORTED VOLUME</span>
+            <span class="ed-stat-num">160 tonnes</span>
+            <p class="ed-stat-caption">Approximate coffee exports in 1912.</p>
+          </div>
+
+          <div class="ed-stat-col">
+            <span class="ed-stat-year">EARLY 1930s &middot; EXPORTED VOLUME</span>
+            <span class="ed-stat-num">More than 10,000 tonnes</span>
+            <p class="ed-stat-caption">Exports reached this level in the early 1930s.</p>
+          </div>
+
+          <div class="ed-stat-col">
+            <span class="ed-stat-year">1938 &middot; EXPORTED VOLUME</span>
+            <span class="ed-stat-num">41,204 tonnes</span>
+            <p class="ed-stat-caption">Exports in 1938, a record at the time.</p>
+          </div>
+        </div>
+
+        <div class="ed-1930s-coda">
+          <div class="ed-prose">
+            <p>Yet the expansion of the industry also exposed tensions within the colonial economy.</p>
+            <p>
+              European plantation owners, traders and Malagasy smallholders competed for resources and market
+              opportunities. Policies designed to support colonial producers sometimes had unintended consequences:
+              local smallholders expanded their production and became increasingly important competitors.
+            </p>
+          </div>
+
+          <div class="ed-1930s-side">
+            <figure class="ed-figure">
+              <div class="ed-img-box ed-photo-1930s">
+                <img src="assets/images/journal/story-03-port-sacks-bw.jpg"
+                  alt="Editorial monochrome illustration of stacked jute coffee sacks on a timber quay" loading="lazy">
+              </div>
+              <figcaption class="ed-figcaption">Jute coffee sacks stacked for maritime export along the coast. <em>(Editorial illustration)</em></figcaption>
+            </figure>
+            <blockquote class="ed-1930s-quote">
+              Behind the export boom was an economy shaped by unequal power and competing interests.
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. 1947 — A TURNING POINT (Solemn Editorial Layout + Grand Centered Pull Quote) -->
+    <section class="ed-band ed-band-ivory" aria-labelledby="sec1947">
+      <div class="ed-wrap">
+        <div class="ed-1947-layout">
+          <div class="ed-1947-leadcol">
+            <span class="ed-eyebrow">A TURNING POINT</span>
+            <span class="ed-1947-year">1947</span>
+            <p class="ed-1947-subnote">
+              Conflict, resistance, and a profound reshaping of the eastern coffee regions and smallholder production.
+            </p>
+          </div>
+
+          <div>
+            <h2 class="ed-heading" id="sec1947">Conflict, resistance and the eastern coffee regions</h2>
+            <div class="ed-prose">
+              <p>
+                In 1947, Madagascar experienced a major nationalist uprising against French colonial rule. The
+                repression that followed had devastating consequences for the country.
+              </p>
+              <p>The eastern regions, where coffee cultivation was particularly important, were deeply affected.</p>
+              <p>
+                The conflict disrupted agricultural activity and contributed to the abandonment of plantations. But the
+                relationship between coffee and the uprising went beyond the destruction of farms.
+              </p>
+              <p>
+                Historical research identifies competition over land, resources and economic influence between colonial
+                settlers and Malagasy producers as part of the wider tensions that contributed to the revolt.
+              </p>
+              <p>
+                The consequences also reshaped the coffee industry. Many small Creole planters were pushed out of the
+                sector, while Malagasy smallholders became even more prominent in coffee production.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="ed-pullquote-wrap">
+          <blockquote class="ed-pullquote">
+            <span class="ed-pullquote-mark" aria-hidden="true">&ldquo;</span>
+            The history of coffee is also a history of the people who cultivated it.
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. VISUAL CHRONOLOGY + 1950s–1966 RECOVERY & OPERATION CAFÉ -->
+    <section class="ed-band ed-band-white" aria-labelledby="secTimeline">
+      <div class="ed-wrap">
+        <!-- True 2-Column Editorial Spine Timeline -->
+        <div class="ed-timeline-header">
+          <div>
+            <span class="ed-eyebrow">VISUAL CHRONOLOGY</span>
+            <h2 class="ed-heading" id="secTimeline">A Century of Malagasy Coffee</h2>
+          </div>
+          <span class="ed-timeline-range">1870s&ndash;1980s</span>
+        </div>
+
+        <div class="ed-timeline-columns">
+          <ol class="ed-timeline-list">
+            <li class="ed-timeline-step">
+              <span class="ed-timeline-date">1870s</span>
+              <p class="ed-timeline-desc">Coffee cultivation gains importance in the Central Highlands and along the eastern coast.</p>
+            </li>
+            <li class="ed-timeline-step">
+              <span class="ed-timeline-date">1895</span>
+              <p class="ed-timeline-desc">French conquest directs the colonial economy toward export crops alongside rising Malagasy cultivation.</p>
+            </li>
+            <li class="ed-timeline-step">
+              <span class="ed-timeline-date">Early 1900s</span>
+              <p class="ed-timeline-desc">Around 1900&ndash;1905, Canephora varieties (Robusta and Kouilou) expand after leaf rust damages Arabica.</p>
+            </li>
+            <li class="ed-timeline-step">
+              <span class="ed-timeline-date">1930s</span>
+              <p class="ed-timeline-desc">Coffee becomes Madagascar&rsquo;s leading export, reaching a record 41,204 tonnes exported in 1938.</p>
+            </li>
+          </ol>
+
+          <ol class="ed-timeline-list">
+            <li class="ed-timeline-step">
+              <span class="ed-timeline-date">1947</span>
+              <p class="ed-timeline-desc">Nationalist uprising deeply affects eastern coffee regions and reshapes smallholder prominence.</p>
+            </li>
+            <li class="ed-timeline-step">
+              <span class="ed-timeline-date">1960</span>
+              <p class="ed-timeline-desc">Independence follows 1950s recovery as annual exports reach approximately 50,000 tonnes.</p>
+            </li>
+            <li class="ed-timeline-step">
+              <span class="ed-timeline-date">1966</span>
+              <p class="ed-timeline-desc"><em>Operation Caf&eacute;</em> launches, supporting 1970s output above 80,000 tonnes produced and ~65,000 tonnes exported.</p>
+            </li>
+            <li class="ed-timeline-step">
+              <span class="ed-timeline-date">1980s</span>
+              <p class="ed-timeline-desc">An estimated 450,000 farmers grow coffee (~53% of export value in 1980) before gradual international decline.</p>
+            </li>
+          </ol>
+        </div>
+
+        <!-- 1950s–1966 Asymmetric Editorial Spread -->
+        <div class="ed-spread-1966">
+          <div>
+            <span class="ed-eyebrow">THE 1950s AND INDEPENDENCE</span>
+            <h2 class="ed-heading">Rebuilding an important agricultural sector</h2>
+            <div class="ed-prose">
+              <p>After the disruptions of the 1940s, coffee production began to recover.</p>
+              <p>
+                During the 1950s, plantation expansion, agricultural support programmes and efforts to improve
+                cultivation helped increase production. By the end of the decade, annual coffee exports had reached
+                approximately 50,000 tonnes.
+              </p>
+              <p>Madagascar became independent in 1960, but coffee remained an important part of its economy.</p>
+              <p>
+                The newly independent country sought to strengthen production, improve plantations and increase the
+                income generated by agricultural exports.
+              </p>
+            </div>
+
+            <figure class="ed-figure">
+              <div class="ed-img-box ed-photo-1950s">
+                <img src="assets/images/journal/story-04-harvest-bw.jpg"
+                  alt="Editorial monochrome illustration of smallholder hands placing coffee cherries into a woven basket" loading="lazy">
+              </div>
+              <figcaption class="ed-figcaption">Smallholder growers carrying forward Madagascar&rsquo;s coffee harvest. <em>(Editorial illustration)</em></figcaption>
+            </figure>
+          </div>
+
+          <article class="ed-opcafe-col" aria-labelledby="sec1966">
+            <span class="ed-eyebrow">1966: OPERATION CAF&Eacute;</span>
+            <h2 class="ed-heading" id="sec1966">A national effort to expand production</h2>
+            <div class="ed-prose">
+              <p>
+                In 1966, the Malagasy government launched <em>Operation Caf&eacute;</em>, a programme designed to
+                develop the coffee sector, particularly along the eastern coast. Its objectives included:
+              </p>
+            </div>
+
+            <ul class="ed-obj-list">
+              <li>Distributing improved coffee plants to smallholders.</li>
+              <li>Rejuvenating older plantations.</li>
+              <li>Introducing better cultivation practices.</li>
+              <li>Increasing production and export capacity.</li>
+            </ul>
+
+            <div class="ed-prose">
+              <p>The programme contributed to a period of strong growth.</p>
+            </div>
+
+            <div class="ed-vol-pair" aria-label="1970s produced versus exported volumes">
+              <div>
+                <span class="ed-vol-label">Produced Volume &middot; 1970s</span>
+                <span class="ed-vol-num">80,000+ tonnes</span>
+                <span class="ed-vol-sub">Produced annually during much of the 1970s</span>
+              </div>
+              <div>
+                <span class="ed-vol-label">Exported Volume &middot; 1970s</span>
+                <span class="ed-vol-num">~65,000 tonnes</span>
+                <span class="ed-vol-sub">Exported on average each year in the 1970s</span>
+              </div>
+            </div>
+
+            <div class="ed-prose">
+              <p>
+                During much of the 1970s, Madagascar produced more than 80,000 tonnes of coffee annually and exported
+                around 65,000 tonnes on average.
+              </p>
+              <p>
+                Coffee had become more than an agricultural crop. Alongside vanilla and cloves, it was a major source of
+                foreign currency for the country.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. THE 1980s AND BEYOND — Sober Editorial Composition -->
+    <section class="ed-band ed-band-sand" aria-labelledby="sec1980s">
+      <div class="ed-wrap">
+        <div class="ed-split-1980s">
+          <div class="ed-sober-figures">
+            <div class="ed-sober-stat">
+              <span class="ed-eyebrow">EARLY 1980s</span>
+              <span class="ed-sober-num">450,000</span>
+              <p class="ed-sober-label">Estimated farmers involved in coffee cultivation in Madagascar.</p>
+            </div>
+
+            <div class="ed-sober-stat">
+              <span class="ed-eyebrow">1980 EXPORT SHARE</span>
+              <span class="ed-sober-num">53%</span>
+              <p class="ed-sober-label">Approximate share of Madagascar&rsquo;s total export value represented by coffee.</p>
+            </div>
+          </div>
+
+          <div>
+            <span class="ed-eyebrow">THE 1980s AND BEYOND</span>
+            <h2 class="ed-heading" id="sec1980s">From international prominence to new challenges</h2>
+            <div class="ed-prose">
+              <p>By the early 1980s, coffee cultivation involved an estimated 450,000 farmers in Madagascar.</p>
+              <p>
+                Its contribution to export earnings had been substantial. In 1980, coffee represented approximately 53%
+                of the country&rsquo;s total export value, together with favourable international prices helping the
+                sector reach an important position.
+              </p>
+              <p>But the industry&rsquo;s prominence gradually faded.</p>
+              <p>
+                Ageing plantations, low productivity, changing international market conditions and difficulties in the
+                organisation of the coffee sector contributed to its decline. The economic transformations and
+                nationalisation policies of the 1970s also affected the wider export economy.
+              </p>
+              <p>
+                Coffee remained part of rural livelihoods, but Madagascar progressively lost some of the international
+                importance it had once held as a coffee exporter.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. CONCLUSION — A HERITAGE THAT CONTINUES (Deep Botanical Green Closing Spread) -->
+    <section class="ed-band ed-band-forest" aria-labelledby="secConclusion">
+      <div class="ed-wrap">
+        <div class="ed-conclusion-grid">
+          <div>
+            <h2 class="ed-heading" id="secConclusion">Looking at Malagasy coffee with a new perspective</h2>
+            <div class="ed-prose">
+              <p>Madagascar&rsquo;s coffee story is not simply a story of export figures or changing markets.</p>
+              <p>
+                It is a story shaped by local farmers, agricultural traditions, colonial trade, economic ambition and
+                generations of cultivation.
+              </p>
+              <p>
+                Robusta remains an important part of this heritage. Its history reflects the evolution of an industry
+                that once occupied a central place in Madagascar&rsquo;s economy.
+              </p>
+              <p>
+                At MADECAF, we believe that discovering Malagasy coffee begins with understanding where it comes from,
+                and the people and history behind it.
+              </p>
+            </div>
+
+            <div class="ed-conclusion-actions" style="margin-top: 1.75rem;">
+              <a href="journal.html" class="btn-light-editorial">&larr; Back to Journal</a>
+            </div>
+          </div>
+
+          <figure class="ed-figure">
+            <div class="ed-img-box ed-photo-conclusion">
+              <img src="assets/images/journal/story-05-terroir-heritage.jpg"
+                alt="Editorial color illustration of Malagasy coffee branches overlooking misty forested highlands" loading="lazy">
+            </div>
+            <figcaption class="ed-figcaption">MADECAF: Discover Madagascar, one bean at a time. <em>(Editorial illustration)</em></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Apple Inspired Footer -->
+  <footer class="footer-apple">
+    <div class="container">
+
+      <!-- Footer Brand Header -->
+      <div class="footer-brand-header"
+        style="display: flex; align-items: center; gap: 0.85rem; margin-bottom: 2.5rem; padding-bottom: 1.5rem; border-bottom: 1px solid rgba(255,255,255,0.08);">
+        <div class="footer-logo-badge">
+          <img src="assets/images/logo-madecaf.png" alt="MADECAF Logo" class="footer-logo-img">
+        </div>
+        <div>
+          <span class="footer-brand-name">MADECAF</span>
+          <p class="footer-tagline" style="margin-bottom: 0;">"Discover Madagascar, One bean at a time"</p>
+        </div>
+      </div>
+
+      <!-- Minimalist Footer Columns: BUSINESS POLICIES & FEEDBACK only -->
+      <div class="footer-grid footer-grid-simplified">
+
+        <!-- Column 1: BUSINESS POLICIES -->
+        <div class="footer-col">
+          <h4 class="footer-heading">BUSINESS POLICIES</h4>
+          <ul class="footer-links">
+            <li><button type="button" class="footer-link-btn" data-modal="modalPrivacy">Privacy Policy</button></li>
+            <li><button type="button" class="footer-link-btn" data-modal="modalTerms">Terms &amp; Conditions</button>
+            </li>
+            <li><button type="button" class="footer-link-btn" data-modal="modalDelivery">Delivery Policy</button></li>
+            <li><button type="button" class="footer-link-btn" data-modal="modalRefund">Refund &amp; Cancellation
+                Policy</button></li>
+            <li><button type="button" class="footer-link-btn" data-modal="modalAiDisclosure">AI Use &amp;
+                Disclosure</button></li>
+          </ul>
+        </div>
+
+        <!-- Column 2: FEEDBACK -->
+        <div class="footer-col">
+          <h4 class="footer-heading">FEEDBACK</h4>
+          <ul class="footer-links">
+            <li>
+              <button type="button" class="footer-feedback-btn" id="btnOpenFeedback" data-modal="modalFeedback">
+                <span>Share Your Feedback</span>
+                <span class="feedback-btn-arrow" aria-hidden="true">&rarr;</span>
+              </button>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Bottom Disclaimer & Copyright -->
+      <div class="footer-bottom">
+        <p class="copyright-text">
+          &copy; 2026 MADECAF. All rights reserved. Academic project: green coffee sourcing between Madagascar
+          and Malaysia.
+        </p>
+      </div>
+  </footer>
+
+
+  <!-- Modal: Share Your Feedback -->
+  <div class="modal-overlay" id="modalFeedback" role="dialog" aria-modal="true" aria-labelledby="feedbackModalTitle"
+    aria-hidden="true">
+    <div class="modal-card modal-compact">
+      <div class="modal-header">
+        <h3 class="modal-title" id="feedbackModalTitle">Share Your Feedback</h3>
+        <button type="button" class="modal-close" data-close-modal aria-label="Close modal">&times;</button>
+      </div>
+      <div class="modal-body">
+        <p class="modal-sub">
+          We welcome your thoughts to help improve the MADECAF platform.
+        </p>
+
+        <form id="siteFeedbackForm" class="b2b-form">
+          <div class="form-group">
+            <label for="feedbackName">Name <span class="label-optional">(Optional)</span></label>
+            <input type="text" id="feedbackName" class="form-input" placeholder="Your name">
+          </div>
+
+          <div class="form-group">
+            <label for="feedbackEmail">Email <span class="label-optional">(Optional)</span></label>
+            <input type="email" id="feedbackEmail" class="form-input" placeholder="you@company.com">
+          </div>
+
+          <div class="form-group">
+            <label for="feedbackMessage">Feedback Message *</label>
+            <textarea id="feedbackMessage" rows="4" class="form-input"
+              placeholder="Share your comments or suggestions..." required></textarea>
+          </div>
+
+          <div class="modal-actions modal-compact-actions">
+            <button type="submit" class="btn btn-primary btn-block">Submit</button>
+            <button type="button" class="btn btn-outline btn-block" data-close-modal>Close</button>
+          </div>
+
+          <div id="siteFeedbackAlert" class="form-alert" style="display:none;" role="alert"></div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Legal Modal 1: Privacy Policy -->
+  <div class="modal-overlay" id="modalPrivacy" role="dialog" aria-modal="true" aria-labelledby="privacyTitle"
+    aria-hidden="true">
+    <div class="modal-card modal-lg">
+      <div class="modal-header">
+        <h3 class="modal-title" id="privacyTitle">Privacy Policy &amp; Client Data Protection</h3>
+        <button class="modal-close" data-close-modal>&times;</button>
+      </div>
+      <div class="modal-body legal-text-content">
+        <h4>1. Information Collected</h4>
+        <p>MADECAF collects business and commercial contact information submitted through our platform forms (including
+          full name, company name, business email, phone number, sourcing preferences, and delivery destinations). This
+          information is gathered solely to facilitate B2B communication between coffee roasters and our sourcing
+          coordinators.</p>
+
+        <h4>2. Use of Information</h4>
+        <p>The information collected is used strictly to prepare tailored green coffee quotations, organize sample
+          dispatches, assess sensory and roasting requirements, and coordinate bilateral logistics between Madagascar
+          and Malaysia. We do not use your information for automated profiling or unsolicited marketing.</p>
+
+        <h4>3. Data Confidentiality &amp; Protection</h4>
+        <p>Client sourcing criteria, sensory evaluation notes, and purchase volumes are treated as strictly confidential
+          commercial information. MADECAF does not sell, lease, or disclose customer data to external advertising
+          brokers or third-party marketing networks.</p>
+
+        <h4>4. Browser Storage</h4>
+        <p>This website uses local browser storage (<code>localStorage</code>) exclusively to maintain your shopping
+          cart selections across browsing sessions. No third-party tracking or cross-site monitoring cookies are
+          deployed.</p>
+
+        <p style="font-size: 0.8rem; color: var(--c-sage); margin-top: 1rem; font-style: italic;">
+          * Note: This policy is prepared for academic demonstration purposes within the MADECAF project and reflects
+          prudent B2B data handling practices.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Legal Modal 2: Terms & Conditions -->
+  <div class="modal-overlay" id="modalTerms" role="dialog" aria-modal="true" aria-labelledby="termsTitle"
+    aria-hidden="true">
+    <div class="modal-card modal-lg">
+      <div class="modal-header">
+        <h3 class="modal-title" id="termsTitle">Terms &amp; Conditions (B2B Green Coffee Sourcing)</h3>
+        <button class="modal-close" data-close-modal>&times;</button>
+      </div>
+      <div class="modal-body legal-text-content">
+        <h4>1. Scope &amp; Nature of Service</h4>
+        <p>MADECAF is a bilateral green coffee sourcing initiative connecting Malagasy coffee producers with Malaysian
+          coffee roasters. All platform interactions, sample requests, and wholesale inquiries are conducted on a
+          business-to-business (B2B) basis.</p>
+
+        <h4>2. Quotations &amp; Order Inquiries</h4>
+        <p>Information and sample pricing displayed on this platform are indicative in Malaysian Ringgit (RM). Formal
+          commercial offers and container allocations are subject to written confirmation, crop harvest availability,
+          and bilateral contract agreement.</p>
+
+        <h4>3. Sample &amp; Wholesale Quantities</h4>
+        <p>Green coffee samples are provided in 1 kg evaluation pouches and 5 kg pilot batches. Wholesale commercial
+          orders require a minimum order quantity (MOQ) of 60 kg (standard jute bag). Custom volume contracts may be
+          negotiated on FOB Toamasina or CIF Port Klang terms.</p>
+
+        <h4>4. Payment &amp; Trade Terms</h4>
+        <p>Payment terms for sample orders and commercial allocations are agreed upon quotation acceptance, utilizing
+          standard international trade instruments (Telegraphic Transfer, Letter of Credit, or local Malaysian business
+          banking).</p>
+
+        <p style="font-size: 0.8rem; color: var(--c-sage); margin-top: 1rem; font-style: italic;">
+          * Note: These Terms &amp; Conditions are drafted for academic project review and do not constitute certified
+          legal contracts. Commercial terms remain subject to negotiation.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Legal Modal 3: Delivery Policy -->
+  <div class="modal-overlay" id="modalDelivery" role="dialog" aria-modal="true" aria-labelledby="deliveryTitle"
+    aria-hidden="true">
+    <div class="modal-card modal-lg">
+      <div class="modal-header">
+        <h3 class="modal-title" id="deliveryTitle">Delivery Policy &amp; Shipping Guidelines</h3>
+        <button class="modal-close" data-close-modal>&times;</button>
+      </div>
+      <div class="modal-body legal-text-content">
+        <h4>1. Sample &amp; Pilot Order Delivery (1 kg &amp; 5 kg)</h4>
+        <p>Sample pouches are prepared in sealed barrier packaging to maintain green bean moisture content during
+          transit. Dispatches to West Malaysia are handled via international express air courier (DHL / FedEx / air
+          freight partners), with estimated transit times of 3 to 7 business days from dispatch.</p>
+
+        <h4>2. Wholesale Shipments (MOQ 60 kg &amp; Container Allocations)</h4>
+        <p>Wholesale orders are packed in standard GrainPro-lined jute bags (60 kg) and transported via scheduled ocean
+          freight from Toamasina, Madagascar to Port Klang (Klang Valley), Malaysia. Maritime transit typically requires
+          20
+          to 35 days depending on shipping line schedules.</p>
+
+        <h4>3. Phytosanitary &amp; Customs Compliance</h4>
+        <p>All green coffee shipments departing Madagascar are accompanied by official Phytosanitary Certificates issued
+          by the Malagasy Ministry of Agriculture, along with Certificate of Origin documentation compliant with
+          Malaysian Department of Agriculture (DOA) import regulations.</p>
+
+        <h4>4. Estimated Timeframes &amp; Tracking</h4>
+        <p>Delivery timeframes provided are realistic estimates based on normal logistics conditions. Tracking
+          references are provided upon consignment dispatch for real-time monitoring.</p>
+
+        <p style="font-size: 0.8rem; color: var(--c-sage); margin-top: 1rem; font-style: italic;">
+          * Note: Shipping terms and transit schedules are illustrative academic projections and subject to carrier
+          operations.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Legal Modal 4: Refund & Cancellation Policy -->
+  <div class="modal-overlay" id="modalRefund" role="dialog" aria-modal="true" aria-labelledby="refundTitle"
+    aria-hidden="true">
+    <div class="modal-card modal-lg">
+      <div class="modal-header">
+        <h3 class="modal-title" id="refundTitle">Refund &amp; Cancellation Policy</h3>
+        <button class="modal-close" data-close-modal>&times;</button>
+      </div>
+      <div class="modal-body legal-text-content">
+        <h4>1. Order Cancellation Prior to Dispatch</h4>
+        <p>Sample requests and pilot orders may be cancelled or modified without penalty prior to handover to the
+          international courier. Cancellation notices should be communicated via our official sourcing email or WhatsApp
+          hotline.</p>
+
+        <h4>2. Sample &amp; Pilot Order Policy</h4>
+        <p>Due to the agricultural and perishable nature of unroasted green coffee beans and international phytosanitary
+          quarantine restrictions, opened or received green coffee samples cannot be returned once delivered in
+          undamaged condition.</p>
+
+        <h4>3. Damaged or Compromised Consignments</h4>
+        <p>If a sample consignment arrives with compromised packaging, moisture ingress, or physical transit damage, the
+          recipient roastery is requested to submit photographic documentation within 48 hours of receipt. Upon
+          verification, MADECAF coordinates a replacement dispatch.</p>
+
+        <h4>4. Wholesale Commercial Orders</h4>
+        <p>Wholesale allocations are governed by tailored commercial purchase agreements, including pre-shipment sample
+          approval (PSS) protocols and standard quality arbitration terms prior to port loading.</p>
+
+        <p style="font-size: 0.8rem; color: var(--c-sage); margin-top: 1rem; font-style: italic;">
+          * Note: This refund and cancellation guideline is developed for academic project simulation and does not
+          represent an executed legal warranty.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Legal Modal 5: AI Use & Disclosure -->
+  <div class="modal-overlay" id="modalAiDisclosure" role="dialog" aria-modal="true" aria-labelledby="aiDisclosureTitle"
+    aria-hidden="true">
+    <div class="modal-card modal-compact modal-ai-policy">
+      <div class="modal-header">
+        <h3 class="modal-title" id="aiDisclosureTitle">AI Use &amp; Disclosure</h3>
+        <button type="button" class="modal-close" data-close-modal aria-label="Close modal">&times;</button>
+      </div>
+      <div class="modal-body legal-text-content">
+        <p>
+          In the interest of transparency, artificial intelligence tools contributed to the design of this website and
+          the preparation of certain content elements for MADECAF.
+        </p>
+
+        <h4>Tools Used</h4>
+        <p>
+          <strong>ChatGPT (OpenAI):</strong> assistance with writing, structuring content, exploring platform features,
+          and preparing certain communication elements.
+        </p>
+        <p>
+          <strong>Antigravity:</strong> assistance with web development and creating the website.
+        </p>
+
+        <p style="margin-top: 0.85rem;">
+          AI tools are not used to evaluate coffee quality, perform cupping, or guarantee coffee characteristics.
+          Preferences selected in the Coffee Matchmaker simply organise buyer requirements for commercial discussion.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification System -->
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <!-- Core JavaScript -->
+  <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>

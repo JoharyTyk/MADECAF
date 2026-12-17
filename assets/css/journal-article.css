@@ -1,0 +1,790 @@
+/* ==========================================================================
+   MADECAF JOURNAL — "MADAGASCAR'S COFFEE STORY"
+   Premium Digital Magazine Editorial Stylesheet (.ed-*)
+   Palette: Deep Botanical Green (#0E2D1E / #133A27), Warm Ivory (#F6F2EA),
+            Coffee Brown (#231811), Terracotta Accent (#B55A3C), Gold (#E5BC54)
+   ========================================================================== */
+
+/* --- Shared Editorial Bands & Typography --- */
+.ed-band {
+  padding: 2.45rem 0;
+}
+
+.ed-band-white {
+  background-color: #FFFFFF;
+  color: #1C2B22;
+}
+
+.ed-band-ivory {
+  background-color: #F6F2EA;
+  color: #1C2B22;
+}
+
+.ed-band-sand {
+  background-color: #F2ECE2;
+  color: #1C2B22;
+}
+
+.ed-band-coffee {
+  background-color: #231811;
+  color: #F6F2EA;
+}
+
+.ed-band-forest {
+  background-color: #0E2D1E;
+  color: #F6F2EA;
+}
+
+.ed-wrap {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.ed-eyebrow {
+  display: block;
+  font-family: var(--font-mono, 'Space Grotesk', monospace);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #B55A3C;
+  margin-bottom: 0.5rem;
+}
+
+.ed-eyebrow-gold {
+  color: #E5BC54;
+}
+
+.ed-heading {
+  font-family: var(--font-editorial, 'Playfair Display', Georgia, serif);
+  font-size: clamp(1.35rem, 2vw, 1.72rem);
+  font-weight: 600;
+  line-height: 1.22;
+  color: #133A27;
+  margin: 0 0 0.9rem;
+}
+
+.ed-band-coffee .ed-heading,
+.ed-band-forest .ed-heading {
+  color: #FFFFFF;
+}
+
+.ed-prose {
+  max-width: 58ch;
+}
+
+.ed-prose p {
+  font-size: 0.96rem;
+  line-height: 1.72;
+  color: #223228;
+  margin: 0 0 0.85rem;
+}
+
+.ed-prose p:last-child {
+  margin-bottom: 0;
+}
+
+.ed-band-coffee .ed-prose p,
+.ed-band-forest .ed-prose p {
+  color: rgba(246, 242, 234, 0.88);
+}
+
+.ed-dropcap::first-letter {
+  font-family: var(--font-editorial, 'Playfair Display', Georgia, serif);
+  float: left;
+  font-size: 3.25rem;
+  line-height: 0.84;
+  padding: 0.2rem 0.6rem 0 0;
+  color: #133A27;
+  font-weight: 600;
+}
+
+.ed-keyline {
+  margin-top: 1.25rem;
+  padding-left: 1rem;
+  border-left: 2px solid #B55A3C;
+  font-family: var(--font-editorial, 'Playfair Display', Georgia, serif);
+  font-size: 1.05rem;
+  font-weight: 600;
+  line-height: 1.45;
+  color: #133A27;
+}
+
+/* --- Documentary & Editorial Figures (Moderate Proportions) --- */
+.ed-figure {
+  margin: 0;
+}
+
+.ed-img-box {
+  overflow: hidden;
+  border-radius: 2px;
+  background-color: #E6DFD3;
+}
+
+.ed-img-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Warm silver-gelatin documentary tone for Wikimedia Commons color photo */
+.ed-doc-bw img {
+  filter: grayscale(100%) contrast(1.06) sepia(12%) brightness(0.97);
+}
+
+.ed-figcaption {
+  margin-top: 0.55rem;
+  font-size: 0.79rem;
+  line-height: 1.48;
+  color: #55665B;
+}
+
+.ed-band-coffee .ed-figcaption {
+  color: rgba(246, 242, 234, 0.70);
+}
+
+.ed-band-forest .ed-figcaption {
+  color: rgba(246, 242, 234, 0.72);
+}
+
+/* Authentic Colonial Stamp Frame (1895 Sidebar) */
+.ed-stamp-figure {
+  margin: 0 0 1.2rem;
+}
+
+.ed-stamp-mat {
+  display: inline-block;
+  padding: 0.4rem;
+  background-color: #F6F2EA;
+  border-radius: 2px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.24);
+}
+
+.ed-stamp-mat img {
+  width: 192px;
+  height: auto;
+  display: block;
+}
+
+.ed-stamp-caption {
+  margin-top: 0.45rem;
+  font-size: 0.74rem;
+  line-height: 1.45;
+  color: rgba(246, 242, 234, 0.72);
+}
+
+/* --- 1. Compact Editorial Masthead / Opener --- */
+.ed-masthead {
+  background-color: #F6F2EA;
+  padding: 1.2rem 0 2.25rem;
+  border-bottom: 1px solid rgba(19, 58, 39, 0.10);
+}
+
+.ed-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 0.8rem;
+  margin-bottom: 1.35rem;
+  border-bottom: 1px solid rgba(19, 58, 39, 0.12);
+}
+
+.ed-back {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #133A27;
+  transition: color 0.2s ease;
+}
+
+.ed-back:hover {
+  color: #B55A3C;
+}
+
+.ed-issue {
+  font-family: var(--font-mono, 'Space Grotesk', monospace);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #5C4033;
+}
+
+.ed-opener-grid {
+  display: grid;
+  grid-template-columns: 1.25fr 0.85fr;
+  gap: 2.75rem;
+  align-items: center;
+}
+
+.ed-title {
+  font-family: var(--font-editorial, 'Playfair Display', Georgia, serif);
+  font-size: clamp(1.72rem, 2.9vw, 2.45rem);
+  font-weight: 600;
+  line-height: 1.08;
+  letter-spacing: -0.015em;
+  color: #133A27;
+  margin: 0 0 0.55rem;
+}
+
+.ed-subtitle {
+  font-family: var(--font-editorial, 'Playfair Display', Georgia, serif);
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(1rem, 1.4vw, 1.18rem);
+  line-height: 1.36;
+  color: #5C4033;
+  margin: 0 0 1rem;
+}
+
+.ed-rule {
+  width: 40px;
+  height: 2px;
+  background-color: #B55A3C;
+  margin-bottom: 0.85rem;
+}
+
+.ed-lead {
+  font-size: 0.95rem;
+  line-height: 1.66;
+  color: #35473C;
+  max-width: 52ch;
+  margin: 0;
+}
+
+.ed-opener-img {
+  height: 225px;
+}
+
+/* --- 2. Period 1870s — Offset Documentary Photo Left + Drop-Cap Prose Right --- */
+.ed-split-1870s {
+  display: grid;
+  grid-template-columns: 0.72fr 1.28fr;
+  gap: 2.5rem;
+  align-items: start;
+}
+
+.ed-split-1870s .ed-figure {
+  margin-top: 0.5rem;
+}
+
+.ed-photo-1870s {
+  height: 230px;
+}
+
+/* --- 3. Period 1895 — Typographic Spread + Deep Botanical Green Archival Sidebar --- */
+.ed-spread-1895 {
+  display: grid;
+  grid-template-columns: 1.22fr 0.78fr;
+  gap: 3.25rem;
+  align-items: start;
+}
+
+.ed-sidebar-note {
+  background-color: #133A27;
+  color: #F6F2EA;
+  padding: 1.85rem 1.75rem;
+  border-top: 3px solid #E5BC54;
+  border-radius: 2px;
+}
+
+.ed-sidebar-year {
+  display: block;
+  font-family: var(--font-editorial, 'Playfair Display', Georgia, serif);
+  font-size: 1.9rem;
+  font-weight: 600;
+  line-height: 1;
+  color: #E5BC54;
+  margin-bottom: 0.9rem;
+}
+
+.ed-sidebar-note p {
+  font-size: 0.92rem;
+  line-height: 1.68;
+  color: rgba(246, 242, 234, 0.92);
+  margin: 0;
+}
+
+/* --- 4. Period Early 1900s — Prose Left + Vertical Botanical Study Right --- */
+.ed-split-1900s {
+  display: grid;
+  grid-template-columns: 1.18fr 0.82fr;
+  gap: 3.25rem;
+  align-items: center;
+}
+
+.ed-photo-1900s {
+  height: 255px;
+}
+
+/* --- 5. Period 1930s — Dark Coffee Export Boom Data Spread --- */
+.ed-1930s-top {
+  max-width: 650px;
+  margin-bottom: 2.15rem;
+}
+
+.ed-stats-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0;
+  border-top: 1px solid rgba(246, 242, 234, 0.18);
+  border-bottom: 1px solid rgba(246, 242, 234, 0.18);
+  margin-bottom: 2.25rem;
+}
+
+.ed-stat-col {
+  padding: 1.75rem 1.5rem 1.75rem 0;
+}
+
+.ed-stat-col + .ed-stat-col {
+  padding-left: 1.5rem;
+  border-left: 1px solid rgba(246, 242, 234, 0.16);
+}
+
+.ed-stat-year {
+  display: block;
+  font-family: var(--font-mono, 'Space Grotesk', monospace);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: #E5BC54;
+  margin-bottom: 0.45rem;
+}
+
+.ed-stat-num {
+  display: block;
+  font-family: var(--font-editorial, 'Playfair Display', Georgia, serif);
+  font-size: clamp(1.5rem, 2.3vw, 2rem);
+  font-weight: 600;
+  line-height: 1.1;
+  color: #FFFFFF;
+  margin-bottom: 0.4rem;
+}
+
+.ed-stat-caption {
+  font-size: 0.86rem;
+  line-height: 1.52;
+  color: rgba(246, 242, 234, 0.78);
+  margin: 0;
+}
+
+.ed-1930s-coda {
+  display: grid;
+  grid-template-columns: 1.12fr 0.88fr;
+  gap: 2.75rem;
+  align-items: start;
+}
+
+.ed-1930s-side {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.ed-photo-1930s {
+  height: 185px;
+}
+
+.ed-1930s-quote {
+  padding-left: 1.15rem;
+  border-left: 2px solid #E5BC54;
+  font-family: var(--font-editorial, 'Playfair Display', Georgia, serif);
+  font-style: italic;
+  font-size: 1.12rem;
+  line-height: 1.48;
+  color: #F6F2EA;
+  margin: 0;
+}
+
+/* --- 6. Period 1947 — Solemn Editorial Layout + Generous Pull Quote --- */
+.ed-1947-layout {
+  display: grid;
+  grid-template-columns: 0.62fr 1.38fr;
+  gap: 3rem;
+  align-items: start;
+}
+
+.ed-1947-leadcol {
+  padding-top: 0.2rem;
+}
+
+.ed-1947-year {
+  display: block;
+  font-family: var(--font-editorial, 'Playfair Display', Georgia, serif);
+  font-size: clamp(2.15rem, 3.4vw, 2.9rem);
+  font-weight: 600;
+  line-height: 0.98;
+  color: #133A27;
+  margin-bottom: 0.65rem;
+}
+
+.ed-1947-subnote {
+  font-size: 0.86rem;
+  line-height: 1.58;
+  color: #5C4033;
+  padding-top: 0.8rem;
+  border-top: 2px solid #B55A3C;
+  margin: 0;
+}
+
+.ed-pullquote-wrap {
+  margin-top: 2.35rem;
+  padding: 2rem 1.25rem 0.25rem;
+  border-top: 1px solid rgba(19, 58, 39, 0.14);
+  text-align: center;
+}
+
+.ed-pullquote {
+  max-width: 680px;
+  margin: 0 auto;
+  font-family: var(--font-editorial, 'Playfair Display', Georgia, serif);
+  font-style: italic;
+  font-size: clamp(1.2rem, 1.9vw, 1.55rem);
+  line-height: 1.44;
+  color: #133A27;
+}
+
+.ed-pullquote-mark {
+  display: block;
+  font-family: var(--font-editorial, 'Playfair Display', Georgia, serif);
+  font-style: normal;
+  font-size: 2.65rem;
+  line-height: 0.75;
+  color: #B55A3C;
+  margin-bottom: 0.6rem;
+}
+
+/* --- 7. Visual Chronology — 2-Column Editorial Spine --- */
+.ed-timeline-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding-bottom: 1rem;
+  margin-bottom: 2rem;
+  border-bottom: 1px solid rgba(19, 58, 39, 0.14);
+}
+
+.ed-timeline-header .ed-heading {
+  margin-bottom: 0;
+}
+
+.ed-timeline-range {
+  font-family: var(--font-mono, 'Space Grotesk', monospace);
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: #5C4033;
+  white-space: nowrap;
+}
+
+.ed-timeline-columns {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0 3.25rem;
+}
+
+.ed-timeline-list {
+  list-style: none;
+  margin: 0;
+  padding: 0 0 0 1.45rem;
+  border-left: 1.5px solid rgba(19, 58, 39, 0.22);
+}
+
+.ed-timeline-step {
+  position: relative;
+  padding-bottom: 1.4rem;
+}
+
+.ed-timeline-step:last-child {
+  padding-bottom: 0.2rem;
+}
+
+.ed-timeline-step::before {
+  content: '';
+  position: absolute;
+  left: -1.79rem;
+  top: 0.35rem;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background-color: #B55A3C;
+  box-shadow: 0 0 0 4px #FFFFFF;
+}
+
+.ed-timeline-date {
+  display: block;
+  font-family: var(--font-editorial, 'Playfair Display', Georgia, serif);
+  font-size: 1.24rem;
+  font-weight: 600;
+  line-height: 1.15;
+  color: #133A27;
+  margin-bottom: 0.22rem;
+}
+
+.ed-timeline-desc {
+  font-size: 0.87rem;
+  line-height: 1.56;
+  color: #3E5045;
+  margin: 0;
+}
+
+/* --- 8. Period 1950s–1966 — Recovery & Operation Café Spread --- */
+.ed-spread-1966 {
+  display: grid;
+  grid-template-columns: 0.92fr 1.08fr;
+  gap: 3.25rem;
+  align-items: start;
+  margin-top: 2.75rem;
+  padding-top: 2.75rem;
+  border-top: 1px solid rgba(19, 58, 39, 0.12);
+}
+
+.ed-photo-1950s {
+  height: 195px;
+  margin-top: 1.2rem;
+}
+
+.ed-opcafe-col {
+  background-color: #F6F2EA;
+  padding: 2rem 2rem;
+  border-top: 3px solid #133A27;
+  border-radius: 2px;
+}
+
+.ed-obj-list {
+  list-style: none;
+  margin: 0.9rem 0 1.1rem;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.ed-obj-list li {
+  position: relative;
+  padding-left: 1.15rem;
+  font-size: 0.93rem;
+  line-height: 1.56;
+  color: #223228;
+}
+
+.ed-obj-list li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.62em;
+  width: 6px;
+  height: 2px;
+  background-color: #B55A3C;
+}
+
+.ed-vol-pair {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.25rem;
+  margin: 1.2rem 0;
+  padding: 1.05rem 0;
+  border-top: 1px solid rgba(19, 58, 39, 0.16);
+  border-bottom: 1px solid rgba(19, 58, 39, 0.16);
+}
+
+.ed-vol-label {
+  display: block;
+  font-family: var(--font-mono, 'Space Grotesk', monospace);
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  color: #B55A3C;
+  margin-bottom: 0.25rem;
+}
+
+.ed-vol-num {
+  display: block;
+  font-family: var(--font-editorial, 'Playfair Display', Georgia, serif);
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1.12;
+  color: #133A27;
+  margin-bottom: 0.2rem;
+}
+
+.ed-vol-sub {
+  display: block;
+  font-size: 0.79rem;
+  line-height: 1.44;
+  color: #4B5D52;
+}
+
+/* --- 9. Period 1980s and Beyond — Sober Editorial Composition --- */
+.ed-split-1980s {
+  display: grid;
+  grid-template-columns: 0.68fr 1.32fr;
+  gap: 3.25rem;
+  align-items: start;
+}
+
+.ed-sober-figures {
+  display: flex;
+  flex-direction: column;
+  gap: 1.4rem;
+  padding-top: 0.35rem;
+}
+
+.ed-sober-stat {
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid rgba(19, 58, 39, 0.16);
+}
+
+.ed-sober-stat:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.ed-sober-num {
+  display: block;
+  font-family: var(--font-editorial, 'Playfair Display', Georgia, serif);
+  font-size: clamp(1.7rem, 2.4vw, 2.15rem);
+  font-weight: 600;
+  line-height: 1.08;
+  color: #231811;
+  margin-bottom: 0.25rem;
+}
+
+.ed-sober-label {
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: #46574C;
+  margin: 0;
+}
+
+/* --- 10. Conclusion — Deep Botanical Green Closing Spread --- */
+.ed-conclusion-grid {
+  display: grid;
+  grid-template-columns: 1.18fr 0.82fr;
+  gap: 3.25rem;
+  align-items: center;
+}
+
+.ed-closing-quote {
+  font-family: var(--font-editorial, 'Playfair Display', Georgia, serif);
+  font-size: 1.2rem;
+  font-weight: 600;
+  line-height: 1.4;
+  color: #E5BC54;
+  margin: 1.3rem 0 0.4rem;
+  padding-top: 1.1rem;
+  border-top: 1px solid rgba(246, 242, 234, 0.18);
+}
+
+.ed-closing-sig {
+  font-family: var(--font-editorial, 'Playfair Display', Georgia, serif);
+  font-style: italic;
+  font-size: 0.95rem;
+  color: rgba(246, 242, 234, 0.84);
+  margin: 0 0 1.6rem;
+}
+
+.ed-conclusion-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.ed-conclusion-actions .btn-primary {
+  background-color: #F6F2EA !important;
+  border-color: #F6F2EA !important;
+  color: #0E2D1E !important;
+}
+
+.ed-conclusion-actions .btn-primary:hover {
+  background-color: #FFFFFF !important;
+  border-color: #FFFFFF !important;
+}
+
+.ed-photo-conclusion {
+  height: 245px;
+}
+
+/* --- Responsive Breakpoints --- */
+@media (max-width: 960px) {
+  .ed-opener-grid,
+  .ed-split-1870s,
+  .ed-spread-1895,
+  .ed-split-1900s,
+  .ed-1930s-coda,
+  .ed-1947-layout,
+  .ed-timeline-columns,
+  .ed-spread-1966,
+  .ed-split-1980s,
+  .ed-conclusion-grid {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+  }
+
+  .ed-split-1870s .ed-figure {
+    margin-top: 0;
+  }
+
+  .ed-stats-row {
+    grid-template-columns: 1fr;
+  }
+
+  .ed-stat-col,
+  .ed-stat-col + .ed-stat-col {
+    padding: 1.25rem 0;
+    border-left: none;
+  }
+
+  .ed-stat-col + .ed-stat-col {
+    border-top: 1px solid rgba(246, 242, 234, 0.16);
+  }
+
+  .ed-timeline-columns {
+    gap: 0;
+  }
+
+  .ed-timeline-list + .ed-timeline-list {
+    padding-top: 1.25rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .ed-band {
+    padding: 2.35rem 0;
+  }
+
+  .ed-masthead {
+    padding: 1.15rem 0 2.15rem;
+  }
+
+  .ed-topbar {
+    margin-bottom: 1.25rem;
+  }
+
+  .ed-opener-img,
+  .ed-photo-1870s,
+  .ed-photo-1900s,
+  .ed-photo-1930s,
+  .ed-photo-1950s,
+  .ed-photo-conclusion {
+    height: 220px;
+  }
+
+  .ed-opcafe-col {
+    padding: 1.45rem 1.3rem;
+  }
+
+  .ed-vol-pair {
+    grid-template-columns: 1fr;
+    gap: 0.9rem;
+  }
+
+  .ed-timeline-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.35rem;
+  }
+}

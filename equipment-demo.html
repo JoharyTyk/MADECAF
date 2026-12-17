@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>External retailer (demo) | MADECAF</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body class="bg-parchment text-botanical">
+  <main class="demo-redirect-main">
+    <div class="demo-redirect-box">
+      <h1 class="demo-redirect-title">External retailer (demo)</h1>
+      <p id="demoCategoryDesc" class="demo-redirect-text">
+        This internal demonstration page represents a redirection to an external coffee equipment retailer for the
+        MADECAF academic project.
+      </p>
+      <div class="demo-redirect-actions">
+        <a href="index.html#equipment" class="btn btn-outline">Return to MADECAF</a>
+      </div>
+    </div>
+  </main>
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const cat = params.get('category');
+    const descEl = document.getElementById('demoCategoryDesc');
+    if (cat === 'sample-roasters') {
+      descEl.textContent = 'Compact sample roasters used to test coffee samples, evaluate bean batches, and develop roast profiles before larger production. This is an internal demonstration page.';
+    } else if (cat === 'commercial-grinders') {
+      descEl.textContent = 'Professional grinders designed to grind beans with consistent particle size for cupping evaluation, espresso, and filter brewing. This is an internal demonstration page.';
+    } else if (cat === 'brewing-espresso') {
+      descEl.textContent = 'Commercial espresso machines and brewing equipment for temperature stability and balanced extraction in roasteries and coffee businesses. This is an internal demonstration page.';
+    }
+  </script>
+</body>
+
+</html>

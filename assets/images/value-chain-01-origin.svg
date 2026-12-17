@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 200" fill="none">
+  <!-- Soft Warm Organic Backdrop Halo -->
+  <ellipse cx="130" cy="108" rx="92" ry="72" fill="#EAE0CE" opacity="0.72"/>
+  <ellipse cx="130" cy="166" rx="84" ry="12" fill="#D8CAB2" opacity="0.55"/>
+
+  <!-- Distant Madagascar Highland Silhouettes -->
+  <path d="M44 152 Q84 114 128 134 Q168 112 216 150 L216 164 L44 164 Z" fill="#A4AA91" opacity="0.34"/>
+  <path d="M56 158 Q104 128 152 146 Q184 134 208 158 Z" fill="#363F32" opacity="0.16"/>
+
+  <!-- Arching Coffee Tree Branch -->
+  <path d="M36 96 C68 62 118 46 186 58 C202 61 214 66 222 72" stroke="#583B2A" stroke-width="4.2" stroke-linecap="round"/>
+  <path d="M104 56 C118 42 138 34 158 34" stroke="#583B2A" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M148 56 C164 46 184 44 202 48" stroke="#583B2A" stroke-width="2.2" stroke-linecap="round"/>
+
+  <!-- Botanical Coffee Leaves (Layered Forest Green & Olive) -->
+  <!-- Upper Left Leaf -->
+  <path d="M72 72 C52 54 48 34 74 28 C94 38 96 58 72 72 Z" fill="#243220"/>
+  <path d="M72 70 C74 54 74 40 74 30" stroke="#C8A464" stroke-width="1" opacity="0.75"/>
+  <!-- Upper Center Leaf -->
+  <path d="M126 42 C116 20 132 10 156 18 C154 36 142 44 126 42 Z" fill="#363F32"/>
+  <path d="M128 40 C138 30 146 24 154 20" stroke="#C8A464" stroke-width="1" opacity="0.7"/>
+  <!-- Upper Right Leaf -->
+  <path d="M174 52 C182 30 206 24 222 38 C212 54 192 58 174 52 Z" fill="#243220"/>
+  <path d="M176 50 C192 44 206 41 218 38" stroke="#C8A464" stroke-width="1" opacity="0.7"/>
+  <!-- Lower Left Leaf -->
+  <path d="M84 68 C78 90 58 102 42 94 C48 76 66 66 84 68 Z" fill="#4A5240"/>
+  <path d="M82 70 C68 78 56 86 45 92" stroke="#F4EDE2" stroke-width="0.9" opacity="0.45"/>
+  <!-- Right Drooping Leaf -->
+  <path d="M188 60 C210 66 226 84 218 100 C198 96 186 78 188 60 Z" fill="#363F32"/>
+  <path d="M190 63 C200 74 209 86 216 97" stroke="#C8A464" stroke-width="0.9" opacity="0.65"/>
+
+  <!-- Ripe Terracotta-Red Coffee Cherry Clusters -->
+  <!-- Cluster 1 -->
+  <circle cx="104" cy="68" r="7.5" fill="#96452E"/>
+  <circle cx="116" cy="73" r="7" fill="#B55D43"/>
+  <circle cx="96" cy="79" r="6.5" fill="#7A3521"/>
+  <circle cx="108" cy="82" r="6.8" fill="#96452E"/>
+  <ellipse cx="102" cy="65" rx="2.2" ry="1.2" transform="rotate(-25 102 65)" fill="#F2D294" opacity="0.75"/>
+  <ellipse cx="114" cy="70" rx="2" ry="1.1" transform="rotate(-25 114 70)" fill="#FAF6F0" opacity="0.55"/>
+
+  <!-- Cluster 2 -->
+  <circle cx="152" cy="64" r="7.2" fill="#96452E"/>
+  <circle cx="164" cy="69" r="6.8" fill="#7A3521"/>
+  <circle cx="156" cy="77" r="6.6" fill="#B55D43"/>
+  <ellipse cx="150" cy="61" rx="2" ry="1.1" transform="rotate(-25 150 61)" fill="#F2D294" opacity="0.75"/>
+
+  <!-- Traditional Woven Malagasy Harvest Basket Filled with Cherries -->
+  <!-- Cherries Mound Inside Basket -->
+  <circle cx="104" cy="118" r="6.5" fill="#96452E"/>
+  <circle cx="116" cy="114" r="7" fill="#B55D43"/>
+  <circle cx="129" cy="112" r="7.2" fill="#96452E"/>
+  <circle cx="142" cy="114" r="7" fill="#7A3521"/>
+  <circle cx="154" cy="118" r="6.5" fill="#96452E"/>
+  <circle cx="111" cy="122" r="6.5" fill="#7A3521"/>
+  <circle cx="124" cy="121" r="6.8" fill="#B55D43"/>
+  <circle cx="137" cy="121" r="6.8" fill="#96452E"/>
+  <circle cx="149" cy="122" r="6.2" fill="#B55D43"/>
+  <circle cx="128" cy="109" r="1.8" fill="#F2D294" opacity="0.8"/>
+  <circle cx="115" cy="111" r="1.6" fill="#FAF6F0" opacity="0.55"/>
+
+  <!-- Basket Rim & Woven Body -->
+  <path d="M88 122 L172 122 L162 162 C160 167 154 170 148 170 L112 170 C106 170 100 167 98 162 Z" fill="#C7AD8C" stroke="#583B2A" stroke-width="2.2" stroke-linejoin="round"/>
+  <rect x="84" y="118" width="92" height="8" rx="4" fill="#B5936B" stroke="#583B2A" stroke-width="2"/>
+  <!-- Woven Pattern Lines -->
+  <path d="M93 136 H167 M96 148 H164 M99 160 H161" stroke="#583B2A" stroke-width="1.3" opacity="0.55"/>
+  <path d="M108 126 L112 169 M122 126 L124 169 M138 126 L136 169 M152 126 L148 169" stroke="#583B2A" stroke-width="1.2" opacity="0.45"/>
+
+  <!-- Subtle Gold Sunburst / Origin Accent -->
+  <circle cx="204" cy="28" r="9" fill="#C8A464" opacity="0.28"/>
+  <circle cx="204" cy="28" r="4.5" fill="#C8A464" opacity="0.72"/>
+</svg>

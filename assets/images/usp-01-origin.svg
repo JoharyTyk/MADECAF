@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 96" fill="none">
+  <!-- Subtle Madagascar Island Silhouette & Botanical Coffee Branch -->
+  <path d="M68 14 C73 19 76 28 74 38 C72 48 69 60 64 72 C60 80 54 84 49 82 C44 80 43 72 46 62 C49 52 52 41 55 30 C58 21 63 13 68 14 Z" fill="#F0ECE3" stroke="#114228" stroke-width="1.6" stroke-linejoin="round"/>
+  <!-- 3 Origin Region Dots (Sambirano, Masomeloka, Mananjary) -->
+  <circle cx="66" cy="24" r="2.6" fill="#7A1F2B"/>
+  <circle cx="67" cy="48" r="2.6" fill="#7A1F2B"/>
+  <circle cx="61" cy="60" r="2.6" fill="#7A1F2B"/>
+  <!-- Arching Botanical Leaf Accent -->
+  <path d="M26 70 C34 52 50 42 78 38" stroke="#114228" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M36 57 C28 46 32 34 44 34 C50 42 46 52 36 57 Z" fill="#114228" opacity="0.16" stroke="#114228" stroke-width="1.4"/>
+  <path d="M84 46 C94 42 100 50 96 60 C86 60 82 54 84 46 Z" fill="#114228" opacity="0.16" stroke="#114228" stroke-width="1.4"/>
+  <circle cx="48" cy="48" r="3.2" fill="#7A1F2B"/>
+  <circle cx="54" cy="52" r="2.8" fill="#7A1F2B" opacity="0.8"/>
+</svg>

@@ -2,7 +2,7 @@
  * MADECAF — Main Client Engine
  * Features:
  * 1. 40-Second Apple Cinema Canvas Engine (4 Synchronized Terroir Scenes)
- * 2. Interactive B2B Shopping Cart with LocalStorage & Promo Codes (WELCOME15, MADAGASCAR)
+ * 2. Interactive B2B Shopping Cart with LocalStorage
  * 3. Algorithmic Coffee Sommelier (Sensory Matchmaker)
  * 4. B2B Checkout & Wholesale Modals with WhatsApp Link Generator
  * 5. Dynamic UI Controllers (Toast, Filter Tabs, Format Selectors)
@@ -59,13 +59,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   };
 
-  const PROMO_CODES = {
-    'WELCOME15': { discount: 0.15, label: '15% Off Welcome Promo' },
-    'MADAGASCAR': { discount: 0.10, label: '10% Off Direct Origin' }
-  };
-
   let cart = [];
-  let appliedPromo = null;
 
   // Load cart from localStorage
   const loadCartFromStorage = () => {
@@ -74,10 +68,7 @@ document.addEventListener('DOMContentLoaded', () => {
       if (stored) {
         cart = JSON.parse(stored);
       }
-      const storedPromo = localStorage.getItem('madecaf_promo');
-      if (storedPromo && PROMO_CODES[storedPromo]) {
-        appliedPromo = storedPromo;
-      }
+      localStorage.removeItem('madecaf_promo');
     } catch (e) {
       console.warn('Could not read from localStorage', e);
       cart = [];
@@ -87,11 +78,6 @@ document.addEventListener('DOMContentLoaded', () => {
   const saveCartToStorage = () => {
     try {
       localStorage.setItem('madecaf_cart', JSON.stringify(cart));
-      if (appliedPromo) {
-        localStorage.setItem('madecaf_promo', appliedPromo);
-      } else {
-        localStorage.removeItem('madecaf_promo');
-      }
     } catch (e) {
       console.warn('Could not write to localStorage', e);
     }
@@ -128,12 +114,6 @@ document.addEventListener('DOMContentLoaded', () => {
   const cartItemsList = document.getElementById('cartItemsList');
   const cartSubtotalEl = document.getElementById('cartSubtotal');
   const cartTotalEl = document.getElementById('cartTotal');
-  const discountRow = document.getElementById('discountRow');
-  const discountCodeName = document.getElementById('discountCodeName');
-  const cartDiscountEl = document.getElementById('cartDiscount');
-  const promoInput = document.getElementById('promoInput');
-  const btnApplyPromo = document.getElementById('btnApplyPromo');
-  const promoFeedback = document.getElementById('promoFeedback');
 
   const openCart = () => {
     cartSlideover.classList.add('active');
@@ -182,7 +162,7 @@ document.addEventListener('DOMContentLoaded', () => {
           <div class="cart-item-top">
             <div>
               <div class="cart-item-name">${item.name}</div>
-              <div class="cart-item-format">${item.formatLabel} &mdash; Unit: RM ${item.price.toFixed(2)}</div>
+              <div class="cart-item-format">${item.formatLabel}, Unit: RM ${item.price.toFixed(2)}</div>
             </div>
             <button class="cart-item-remove" data-action="remove" data-index="${idx}" aria-label="Remove item">Remove</button>
           </div>
@@ -200,21 +180,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Calculate totals
     const subtotal = cart.reduce((acc, item) => acc + (item.price * item.quantity), 0);
-    let discountAmount = 0;
-
-    if (appliedPromo && PROMO_CODES[appliedPromo]) {
-      const rate = PROMO_CODES[appliedPromo].discount;
-      discountAmount = subtotal * rate;
-      if (discountRow) {
-        discountRow.style.display = 'flex';
-        discountCodeName.textContent = appliedPromo;
-        cartDiscountEl.textContent = `-RM ${discountAmount.toFixed(2)}`;
-      }
-    } else if (discountRow) {
-      discountRow.style.display = 'none';
-    }
-
-    const grandTotal = Math.max(0, subtotal - discountAmount);
+    const grandTotal = Math.max(0, subtotal);
 
     if (cartSubtotalEl) cartSubtotalEl.textContent = `RM ${subtotal.toFixed(2)}`;
     if (cartTotalEl) cartTotalEl.textContent = `RM ${grandTotal.toFixed(2)}`;
@@ -244,27 +210,6 @@ document.addEventListener('DOMContentLoaded', () => {
         cart.splice(index, 1);
         renderCart();
         showToast('Item removed from cart');
-      }
-    });
-  }
-
-  // Promo Code Validation
-  if (btnApplyPromo && promoInput) {
-    btnApplyPromo.addEventListener('click', () => {
-      const code = promoInput.value.trim().toUpperCase();
-      if (!code) return;
-
-      if (PROMO_CODES[code]) {
-        appliedPromo = code;
-        promoFeedback.className = 'promo-feedback success';
-        promoFeedback.textContent = `Promo code "${code}" successfully applied (${PROMO_CODES[code].label})!`;
-        promoFeedback.style.display = 'block';
-        renderCart();
-        showToast(`Promo "${code}" applied!`);
-      } else {
-        promoFeedback.className = 'promo-feedback error';
-        promoFeedback.textContent = `Invalid code. Try "WELCOME15" (-15%) or "MADAGASCAR" (-10%).`;
-        promoFeedback.style.display = 'block';
       }
     });
   }
@@ -414,16 +359,16 @@ document.addEventListener('DOMContentLoaded', () => {
       id: 1,
       start: 0,
       end: 10,
-      tag: 'SCENE 1 / 4 — TERROIR & INDIGENOUS CANOPY',
+      tag: 'SCENE 1 / 4: TERROIR & INDIGENOUS CANOPY',
       title: 'THE WILD GREEN HEART',
-      sub: 'Mananjary, Sambirano & Masomeloka — Altitude 450m',
+      sub: 'Mananjary, Sambirano & Masomeloka (Altitude 450m)',
       glow: 'rgba(54, 63, 50, 0.45)'
     },
     {
       id: 2,
       start: 10,
       end: 20,
-      tag: 'SCENE 2 / 4 — SELECTIVE HARVEST & SCREEN 18',
+      tag: 'SCENE 2 / 4: SELECTIVE HARVEST & SCREEN 18',
       title: 'PRECISION SORTING',
       sub: 'Density Calibration, Defect Count &le; 5, Moisture 11.2%',
       glow: 'rgba(113, 117, 94, 0.45)'
@@ -432,18 +377,18 @@ document.addEventListener('DOMContentLoaded', () => {
       id: 3,
       start: 20,
       end: 30,
-      tag: 'SCENE 3 / 4 — DIRECT MALAYSIA AIR CORRIDOR',
+      tag: 'SCENE 3 / 4: DIRECT MALAYSIA AIR CORRIDOR',
       title: 'AIR FREIGHT COURIER',
-      sub: 'Antananarivo (TNR) &rarr; Kuala Lumpur (KUL) — Nitrogen Foil Pouches',
+      sub: 'Antananarivo (TNR) &rarr; Kuala Lumpur (KUL), Nitrogen Foil Pouches',
       glow: 'rgba(164, 136, 102, 0.45)'
     },
     {
       id: 4,
       start: 30,
       end: 40,
-      tag: 'SCENE 4 / 4 — THE CUPPING TABLE',
+      tag: 'SCENE 4 / 4: THE CUPPING TABLE',
       title: 'SPECIALTY CUPPING SCORE',
-      sub: 'Zero Harshness, Rich Crema — Cocoa Nibs, Toasted Almond, Cane Sugar',
+      sub: 'Zero Harshness, Rich Crema: Cocoa Nibs, Toasted Almond, Cane Sugar',
       glow: 'rgba(122, 75, 42, 0.45)'
     }
   ];
@@ -820,57 +765,206 @@ document.addEventListener('DOMContentLoaded', () => {
   const matchmakerForm = document.getElementById('matchmakerForm');
   const matchResult = document.getElementById('matchResult');
   const briefSummaryGrid = document.getElementById('briefSummaryGrid');
+  const btnCloseBrief = document.getElementById('btnCloseBrief');
   const btnApplyMatchToSourcing = document.getElementById('btnApplyMatchToSourcing');
   const matchmakerPrefillNotice = document.getElementById('matchmakerPrefillNotice');
   const btnApplyMatchToContact = document.getElementById('btnApplyMatchToContact');
-  const flavourPillsGroup = document.getElementById('flavourPillsGroup');
 
   let lastMatch = null;
 
-  // Interactive Flavour Preference Pills (multi-select)
-  if (flavourPillsGroup) {
-    flavourPillsGroup.querySelectorAll('.flavour-pill').forEach(pill => {
-      pill.addEventListener('click', () => {
-        pill.classList.toggle('active');
-        const isActive = pill.classList.contains('active');
-        pill.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+  // Compact Multi-Select Desired Flavour Notes Dropdown + Custom Notes
+  const flavourDropdown = document.getElementById('flavourDropdown');
+  const flavourDropdownTrigger = document.getElementById('flavourDropdownTrigger');
+  const flavourDropdownSummary = document.getElementById('flavourDropdownSummary');
+  const flavourSelectedTags = document.getElementById('flavourSelectedTags');
+  const flavourDropdownPanel = document.getElementById('flavourDropdownPanel');
+  const critFlavourOther = document.getElementById('critFlavourOther');
+  const btnAddCustomFlavour = document.getElementById('btnAddCustomFlavour');
+  const btnClearFlavours = document.getElementById('btnClearFlavours');
+  const btnDoneFlavours = document.getElementById('btnDoneFlavours');
+
+  let customFlavourNotes = [];
+
+  const getSelectedFlavours = () => {
+    const selected = [];
+    if (flavourDropdownPanel) {
+      flavourDropdownPanel.querySelectorAll('input[type="checkbox"]:checked').forEach(cb => {
+        selected.push(cb.value);
       });
+    }
+    customFlavourNotes.forEach(note => selected.push(note));
+    return selected;
+  };
+
+  const escapeHtml = (str) => str.replace(/[&<>"']/g, ch => (
+    { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]
+  ));
+
+  const renderFlavourSelectionUI = () => {
+    const selected = getSelectedFlavours();
+
+    if (flavourDropdownSummary) {
+      if (selected.length === 0) {
+        flavourDropdownSummary.textContent = 'Select desired flavour notes...';
+        flavourDropdownSummary.classList.add('is-placeholder');
+      } else if (selected.length <= 3) {
+        flavourDropdownSummary.textContent = selected.join(', ');
+        flavourDropdownSummary.classList.remove('is-placeholder');
+      } else {
+        flavourDropdownSummary.textContent = `${selected.slice(0, 2).join(', ')} (+${selected.length - 2} more)`;
+        flavourDropdownSummary.classList.remove('is-placeholder');
+      }
+    }
+
+    if (flavourSelectedTags) {
+      if (selected.length === 0) {
+        flavourSelectedTags.innerHTML = '';
+        flavourSelectedTags.style.display = 'none';
+      } else {
+        flavourSelectedTags.style.display = 'flex';
+        flavourSelectedTags.innerHTML = selected.map(note => {
+          const isCustom = customFlavourNotes.includes(note);
+          const safe = escapeHtml(note);
+          return `<span class="flavour-tag-chip">${safe}<button type="button" class="flavour-tag-remove" data-remove-note="${safe}" data-is-custom="${isCustom}" aria-label="Remove ${safe}">&times;</button></span>`;
+        }).join('');
+      }
+    }
+  };
+
+  const closeFlavourDropdown = () => {
+    if (!flavourDropdown) return;
+    flavourDropdown.classList.remove('open');
+    if (flavourDropdownTrigger) flavourDropdownTrigger.setAttribute('aria-expanded', 'false');
+  };
+
+  const addCustomNoteFromInput = () => {
+    if (!critFlavourOther) return;
+    const raw = critFlavourOther.value.trim();
+    if (!raw) return;
+    const existing = getSelectedFlavours().map(n => n.toLowerCase());
+    if (!existing.includes(raw.toLowerCase())) {
+      customFlavourNotes.push(raw);
+    }
+    critFlavourOther.value = '';
+    renderFlavourSelectionUI();
+  };
+
+  if (flavourDropdown && flavourDropdownTrigger && flavourDropdownPanel) {
+    flavourDropdownTrigger.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const isOpen = flavourDropdown.classList.toggle('open');
+      flavourDropdownTrigger.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
     });
+
+    flavourDropdownPanel.addEventListener('change', (e) => {
+      if (e.target && e.target.matches('input[type="checkbox"]')) {
+        renderFlavourSelectionUI();
+      }
+    });
+
+    if (btnAddCustomFlavour) {
+      btnAddCustomFlavour.addEventListener('click', addCustomNoteFromInput);
+    }
+
+    if (critFlavourOther) {
+      critFlavourOther.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter') {
+          e.preventDefault();
+          addCustomNoteFromInput();
+        }
+      });
+    }
+
+    if (btnClearFlavours) {
+      btnClearFlavours.addEventListener('click', () => {
+        flavourDropdownPanel.querySelectorAll('input[type="checkbox"]:checked').forEach(cb => {
+          cb.checked = false;
+        });
+        customFlavourNotes = [];
+        if (critFlavourOther) critFlavourOther.value = '';
+        renderFlavourSelectionUI();
+      });
+    }
+
+    if (btnDoneFlavours) {
+      btnDoneFlavours.addEventListener('click', () => {
+        addCustomNoteFromInput();
+        closeFlavourDropdown();
+      });
+    }
+
+    if (flavourSelectedTags) {
+      flavourSelectedTags.addEventListener('click', (e) => {
+        const btn = e.target.closest('.flavour-tag-remove');
+        if (!btn) return;
+        const noteToRemove = btn.getAttribute('data-remove-note');
+        const isCustom = btn.getAttribute('data-is-custom') === 'true';
+        if (isCustom) {
+          customFlavourNotes = customFlavourNotes.filter(n => n !== noteToRemove);
+        } else {
+          flavourDropdownPanel.querySelectorAll('input[type="checkbox"]').forEach(cb => {
+            if (cb.value === noteToRemove) cb.checked = false;
+          });
+        }
+        renderFlavourSelectionUI();
+      });
+    }
+
+    document.addEventListener('click', (e) => {
+      if (!flavourDropdown.contains(e.target)) {
+        closeFlavourDropdown();
+      }
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeFlavourDropdown();
+    });
+
+    renderFlavourSelectionUI();
   }
 
   if (matchmakerForm) {
     matchmakerForm.addEventListener('submit', (e) => {
       e.preventDefault();
+      addCustomNoteFromInput();
+      closeFlavourDropdown();
 
       const roastSelect = document.getElementById('critRoast');
       const processSelect = document.getElementById('critProcess');
       const appSelect = document.getElementById('critApplication');
       const bodySelect = document.getElementById('critBody');
       const aciditySelect = document.getElementById('critAcidity');
+      const budgetInput = document.getElementById('critBudget');
+      const quantityInput = document.getElementById('critQuantity');
 
       const roastVal = roastSelect ? roastSelect.value : 'Medium';
-      const processVal = processSelect ? processSelect.value : 'Natural';
+      const processVal = processSelect ? processSelect.value : 'No preference';
       const appVal = appSelect ? appSelect.value : 'Espresso';
       const bodyVal = bodySelect ? bodySelect.value : 'Full';
       const acidityVal = aciditySelect ? aciditySelect.value : 'Low';
 
-      const selectedFlavours = [];
-      if (flavourPillsGroup) {
-        flavourPillsGroup.querySelectorAll('.flavour-pill.active').forEach(pill => {
-          const f = pill.getAttribute('data-flavour');
-          if (f) selectedFlavours.push(f);
-        });
-      }
+      const rawBudget = budgetInput ? budgetInput.value.trim() : '';
+      const rawQuantity = quantityInput ? quantityInput.value.trim() : '';
+      const budgetVal = rawBudget !== '' && !Number.isNaN(Number(rawBudget))
+        ? `RM ${Number(rawBudget).toLocaleString('en-MY')}`
+        : 'Not specified';
+      const quantityVal = rawQuantity !== '' && !Number.isNaN(Number(rawQuantity))
+        ? `${Number(rawQuantity).toLocaleString('en-MY')} kg`
+        : 'Not specified';
+
+      const selectedFlavours = getSelectedFlavours();
       const flavoursText = selectedFlavours.length > 0 ? selectedFlavours.join(', ') : 'No specific preference';
 
       const formattedBrief =
         `CUSTOM SOURCING BRIEF\n` +
         `- Roasting Profile: ${roastVal}\n` +
         `- Preferred Processing: ${processVal}\n` +
-        `- Flavour Preferences: ${flavoursText}\n` +
+        `- Intended Application: ${appVal}\n` +
         `- Body: ${bodyVal}\n` +
         `- Acidity: ${acidityVal}\n` +
-        `- Intended Application: ${appVal}`;
+        `- Desired Flavour Notes: ${flavoursText}\n` +
+        `- Estimated Budget (RM): ${budgetVal}\n` +
+        `- Desired Quantity (kg): ${quantityVal}`;
 
       lastMatch = {
         roast: roastVal,
@@ -879,6 +973,8 @@ document.addEventListener('DOMContentLoaded', () => {
         body: bodyVal,
         acidity: acidityVal,
         application: appVal,
+        budget: budgetVal,
+        quantity: quantityVal,
         formattedBrief
       };
 
@@ -886,27 +982,35 @@ document.addEventListener('DOMContentLoaded', () => {
         briefSummaryGrid.innerHTML = `
           <div class="brief-item">
             <span class="brief-label">Roasting Profile</span>
-            <strong class="brief-val">${roastVal}</strong>
+            <strong class="brief-val">${escapeHtml(roastVal)}</strong>
           </div>
           <div class="brief-item">
             <span class="brief-label">Preferred Processing</span>
-            <strong class="brief-val">${processVal}</strong>
-          </div>
-          <div class="brief-item">
-            <span class="brief-label">Flavour Preferences</span>
-            <strong class="brief-val">${flavoursText}</strong>
-          </div>
-          <div class="brief-item">
-            <span class="brief-label">Body</span>
-            <strong class="brief-val">${bodyVal}</strong>
-          </div>
-          <div class="brief-item">
-            <span class="brief-label">Acidity</span>
-            <strong class="brief-val">${acidityVal}</strong>
+            <strong class="brief-val">${escapeHtml(processVal)}</strong>
           </div>
           <div class="brief-item">
             <span class="brief-label">Intended Application</span>
-            <strong class="brief-val">${appVal}</strong>
+            <strong class="brief-val">${escapeHtml(appVal)}</strong>
+          </div>
+          <div class="brief-item">
+            <span class="brief-label">Body</span>
+            <strong class="brief-val">${escapeHtml(bodyVal)}</strong>
+          </div>
+          <div class="brief-item">
+            <span class="brief-label">Acidity</span>
+            <strong class="brief-val">${escapeHtml(acidityVal)}</strong>
+          </div>
+          <div class="brief-item">
+            <span class="brief-label">Desired Flavour Notes</span>
+            <strong class="brief-val">${escapeHtml(flavoursText)}</strong>
+          </div>
+          <div class="brief-item">
+            <span class="brief-label">Estimated Budget (RM)</span>
+            <strong class="brief-val">${escapeHtml(budgetVal)}</strong>
+          </div>
+          <div class="brief-item">
+            <span class="brief-label">Desired Quantity (kg)</span>
+            <strong class="brief-val">${escapeHtml(quantityVal)}</strong>
           </div>
         `;
       }
@@ -921,6 +1025,12 @@ document.addEventListener('DOMContentLoaded', () => {
       }
 
       showToast('Custom Sourcing Brief generated.');
+    });
+  }
+
+  if (btnCloseBrief && matchResult) {
+    btnCloseBrief.addEventListener('click', () => {
+      matchResult.style.display = 'none';
     });
   }
 
@@ -980,16 +1090,15 @@ document.addEventListener('DOMContentLoaded', () => {
 
       // Render order recap
       const subtotal = cart.reduce((acc, item) => acc + (item.price * item.quantity), 0);
-      const discount = appliedPromo && PROMO_CODES[appliedPromo] ? subtotal * PROMO_CODES[appliedPromo].discount : 0;
-      const total = subtotal - discount;
+      const total = subtotal;
 
-      const itemsSummary = cart.map(i => `- ${i.quantity}x ${i.name} (${i.formatLabel}) — RM ${(i.price * i.quantity).toFixed(2)}`).join('<br>');
+      const itemsSummary = cart.map(i => `- ${i.quantity}x ${i.name} (${i.formatLabel}): RM ${(i.price * i.quantity).toFixed(2)}`).join('<br>');
 
       checkoutRecapBox.innerHTML = `
         <div style="font-weight:700; color:var(--c-botanical); margin-bottom:0.4rem;">Selected Sample Pouches (${cart.reduce((a, b) => a + b.quantity, 0)} items):</div>
         <div style="font-size:0.85rem; color:var(--c-muted-text); margin-bottom:0.75rem;">${itemsSummary}</div>
         <div style="border-top:1px solid rgba(54,63,50,0.1); padding-top:0.4rem; font-weight:700;">
-          Estimated Total: RM ${total.toFixed(2)} ${appliedPromo ? `(Discount code ${appliedPromo} applied)` : ''}
+          Estimated Total: RM ${total.toFixed(2)}
         </div>
       `;
 
@@ -1009,9 +1118,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const address = document.getElementById('chkAddress').value.trim();
 
       const cartSummaryText = cart.map(i => `${i.quantity}x ${i.name} [${i.formatLabel}]`).join(', ');
-      const subtotal = cart.reduce((acc, item) => acc + (item.price * item.quantity), 0);
-      const discount = appliedPromo && PROMO_CODES[appliedPromo] ? subtotal * PROMO_CODES[appliedPromo].discount : 0;
-      const total = subtotal - discount;
+      const total = cart.reduce((acc, item) => acc + (item.price * item.quantity), 0);
 
       // Construct formatted WhatsApp message payload
       const waMsg = encodeURIComponent(
@@ -1031,7 +1138,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
       // Reset cart
       cart = [];
-      appliedPromo = null;
       saveCartToStorage();
       renderCart();
 
@@ -1052,7 +1158,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const selectedCoffee = coffeeName || 'Malagasy Green Robusta';
 
     if (messageInput) {
-      messageInput.value = `WHOLESALE INQUIRY — ${selectedCoffee} (MOQ 60 kg)\n\nHello MADECAF team, we would like to discuss wholesale availability and shipping terms for ${selectedCoffee}.`;
+      messageInput.value = `WHOLESALE INQUIRY: ${selectedCoffee} (MOQ 60 kg)\n\nHello MADECAF team, we would like to discuss wholesale availability and shipping terms for ${selectedCoffee}.`;
     }
 
     if (contactSection) {
@@ -1065,14 +1171,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
     showToast(`Wholesale inquiry for ${selectedCoffee} loaded into the Contact form.`);
   };
-
-  // Section 3: Coffee Equipment & Accessories Partner Controllers
-  const modalEquipmentAffiliate = document.getElementById('modalEquipmentAffiliate');
-  document.querySelectorAll('.btn-partner-link').forEach(btn => {
-    btn.addEventListener('click', () => {
-      if (modalEquipmentAffiliate) modalEquipmentAffiliate.classList.add('active');
-    });
-  });
 
   // =========================================================================
   // 9. GENERAL MODALS (Privacy, Terms, Delivery, Refund, Close triggers)
@@ -1100,8 +1198,16 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      document.querySelectorAll('.modal-overlay.active').forEach(modal => {
+        modal.classList.remove('active');
+      });
+    }
+  });
+
   // =========================================================================
-  // 10. SOURCING CONTACT FORM CONTROLLER (Simplified 4-field B2B Form)
+  // 10. SOURCING CONTACT FORM & FEEDBACK FORM CONTROLLERS
   // =========================================================================
   const sourcingContactForm = document.getElementById('sourcingContactForm');
   const contactFeedback = document.getElementById('contactFeedback');
@@ -1113,51 +1219,267 @@ document.addEventListener('DOMContentLoaded', () => {
       const name = document.getElementById('contactName').value.trim();
       const roastery = document.getElementById('contactRoastery').value.trim();
       const email = document.getElementById('contactEmail').value.trim();
-      const message = document.getElementById('contactMessage').value.trim();
 
       contactFeedback.className = 'form-alert success';
       contactFeedback.innerHTML = `
-        <div style="font-weight: 700; margin-bottom: 0.35rem;">Thank you, ${name} (${roastery})!</div>
-        <p style="margin: 0; line-height: 1.5;">Your inquiry has been received by our sourcing desk. Our team will review your message and reach out to <strong>${email}</strong> directly.</p>
-        <div style="margin-top: 0.75rem;">
-          <a href="https://wa.me/601160808293?text=${encodeURIComponent(`Hello MADECAF, I submitted an inquiry on behalf of ${roastery} (${name}, ${email}):\n\n${message}`)}" target="_blank" rel="noopener noreferrer" class="btn btn-wa-full" style="display: inline-flex; padding: 0.5rem 1rem; font-size: 0.85rem;">
-            Continue via WhatsApp Desk (+60 11 6080 8293)
-          </a>
-        </div>
+        <div style="font-weight: 700; margin-bottom: 0.25rem;">Thank you, ${name} (${roastery}).</div>
+        <p style="margin: 0; line-height: 1.5;">Your enquiry has been received. We will review your message and follow up at <strong>${email}</strong>.</p>
       `;
       contactFeedback.style.display = 'block';
 
-      showToast('Inquiry submitted to MADECAF.');
+      showToast('Enquiry submitted to MADECAF.');
       sourcingContactForm.reset();
     });
   }
 
+  const siteFeedbackForm = document.getElementById('siteFeedbackForm');
+  const siteFeedbackAlert = document.getElementById('siteFeedbackAlert');
+
+  if (siteFeedbackForm) {
+    siteFeedbackForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const feedbackName = document.getElementById('feedbackName').value.trim();
+      const greeting = feedbackName ? `Thank you, ${feedbackName}!` : 'Thank you for your feedback!';
+
+      if (siteFeedbackAlert) {
+        siteFeedbackAlert.className = 'form-alert success';
+        siteFeedbackAlert.innerHTML = `
+          <div style="font-weight: 700; margin-bottom: 0.2rem;">${greeting}</div>
+          <p style="margin: 0; line-height: 1.45;">Your feedback has been recorded.</p>
+        `;
+        siteFeedbackAlert.style.display = 'block';
+      }
+
+      showToast('Feedback submitted. Thank you!');
+      siteFeedbackForm.reset();
+    });
+  }
+
   // =========================================================================
-  // 11. NAVBAR CONTROLLER & MOBILE MENU
+  // 11. NAVBAR CONTROLLER, DROPDOWN SUB-MENU & MOBILE MENU
   // =========================================================================
   const mainHeader = document.getElementById('mainHeader');
   const mobileToggle = document.getElementById('mobileToggle');
   const primaryNav = document.getElementById('primaryNav');
+  const navDropdowns = document.querySelectorAll('.nav-item-dropdown');
+
+  const closeAllDropdowns = (exceptEl = null) => {
+    navDropdowns.forEach(dd => {
+      if (dd === exceptEl) return;
+      dd.classList.remove('open');
+      const trig = dd.querySelector('.nav-dropdown-trigger');
+      if (trig) trig.setAttribute('aria-expanded', 'false');
+    });
+  };
+
+  const closeMobileMenu = () => {
+    if (!primaryNav || !mobileToggle) return;
+    primaryNav.classList.remove('active');
+    mobileToggle.classList.remove('active');
+    mobileToggle.setAttribute('aria-expanded', 'false');
+    closeAllDropdowns();
+  };
 
   window.addEventListener('scroll', () => {
-    if (window.scrollY > 40) {
+    if (mainHeader && window.scrollY > 40) {
       mainHeader.classList.add('scrolled');
-    } else {
+    } else if (mainHeader) {
       mainHeader.classList.remove('scrolled');
     }
   });
 
+  if (navDropdowns.length > 0) {
+    navDropdowns.forEach(dd => {
+      const trig = dd.querySelector('.nav-dropdown-trigger');
+      if (!trig) return;
+
+      trig.addEventListener('click', (e) => {
+        e.stopPropagation();
+        closeAllDropdowns(dd);
+        const isOpen = dd.classList.toggle('open');
+        trig.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      });
+
+      dd.querySelectorAll('.nav-dropdown-link').forEach(link => {
+        link.addEventListener('click', () => {
+          closeAllDropdowns();
+          closeMobileMenu();
+        });
+      });
+    });
+
+    document.addEventListener('click', (e) => {
+      let clickedInside = false;
+      navDropdowns.forEach(dd => {
+        if (dd.contains(e.target)) clickedInside = true;
+      });
+      if (!clickedInside) closeAllDropdowns();
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        closeAllDropdowns();
+        closeMobileMenu();
+      }
+    });
+  }
+
+  // Continuous Auto-Scrolling Horizontal Community Gallery (community.html)
+  const galleryTrack = document.getElementById('communityGalleryTrack');
+  const galleryPrev = document.getElementById('galleryPrevBtn');
+  const galleryNext = document.getElementById('galleryNextBtn');
+  const galleryTogglePlayBtn = document.getElementById('galleryTogglePlayBtn');
+  const galleryPlayIcon = document.getElementById('galleryPlayIcon');
+  const galleryPlayLabel = document.getElementById('galleryPlayLabel');
+  const galleryProgressFill = document.getElementById('galleryProgressFill');
+
+  if (galleryTrack) {
+    const galleryReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    // Duplicate slides once for seamless continuous looping (hidden from assistive tech)
+    const originalSlides = Array.from(galleryTrack.children);
+    originalSlides.forEach(slide => {
+      const clone = slide.cloneNode(true);
+      clone.setAttribute('aria-hidden', 'true');
+      galleryTrack.appendChild(clone);
+    });
+
+    let userPaused = galleryReducedMotion;
+    let interactionPaused = false;
+    let isDragging = false;
+    let dragStartX = 0;
+    let dragStartScroll = 0;
+    let resumeTimer = null;
+    let lastTimestamp = null;
+    const pixelsPerSecond = 34; // Calm, unhurried editorial pace
+
+    const getLoopSpan = () => Math.max(1, galleryTrack.scrollWidth / 2);
+
+    const updateProgressBar = () => {
+      if (!galleryProgressFill) return;
+      const loopSpan = getLoopSpan();
+      const normalized = ((galleryTrack.scrollLeft % loopSpan) + loopSpan) % loopSpan;
+      const pct = Math.max(12, Math.min(100, (normalized / loopSpan) * 100));
+      galleryProgressFill.style.width = `${pct.toFixed(1)}%`;
+    };
+
+    const syncPlayButtonUI = () => {
+      if (!galleryTogglePlayBtn) return;
+      galleryTogglePlayBtn.setAttribute('aria-pressed', userPaused ? 'true' : 'false');
+      galleryTogglePlayBtn.setAttribute('aria-label', userPaused ? 'Resume gallery auto-scroll' : 'Pause gallery auto-scroll');
+      if (galleryPlayIcon) galleryPlayIcon.innerHTML = userPaused ? '&#9654;' : '&#10074;&#10074;';
+      if (galleryPlayLabel) galleryPlayLabel.textContent = userPaused ? 'Play' : 'Pause';
+    };
+
+    const pauseTemporarily = (ms = 2400) => {
+      interactionPaused = true;
+      if (resumeTimer) clearTimeout(resumeTimer);
+      resumeTimer = setTimeout(() => {
+        interactionPaused = false;
+      }, ms);
+    };
+
+    const tick = (timestamp) => {
+      if (lastTimestamp !== null && !userPaused && !interactionPaused && !isDragging) {
+        const dt = Math.min(0.05, (timestamp - lastTimestamp) / 1000);
+        const loopSpan = getLoopSpan();
+        let nextScroll = galleryTrack.scrollLeft + pixelsPerSecond * dt;
+        if (nextScroll >= loopSpan) {
+          nextScroll -= loopSpan;
+        }
+        galleryTrack.scrollLeft = nextScroll;
+        updateProgressBar();
+      }
+      lastTimestamp = timestamp;
+      window.requestAnimationFrame(tick);
+    };
+
+    syncPlayButtonUI();
+    updateProgressBar();
+    window.requestAnimationFrame(tick);
+
+    if (galleryTogglePlayBtn) {
+      galleryTogglePlayBtn.addEventListener('click', () => {
+        userPaused = !userPaused;
+        syncPlayButtonUI();
+      });
+    }
+
+    const scrollStep = () => Math.max(320, Math.round(galleryTrack.clientWidth * 0.62));
+
+    if (galleryPrev) {
+      galleryPrev.addEventListener('click', () => {
+        pauseTemporarily(2600);
+        const loopSpan = getLoopSpan();
+        if (galleryTrack.scrollLeft < 40) {
+          galleryTrack.scrollLeft += loopSpan;
+        }
+        galleryTrack.scrollBy({ left: -scrollStep(), behavior: 'smooth' });
+      });
+    }
+
+    if (galleryNext) {
+      galleryNext.addEventListener('click', () => {
+        pauseTemporarily(2600);
+        galleryTrack.scrollBy({ left: scrollStep(), behavior: 'smooth' });
+      });
+    }
+
+    // Pause cleanly on hover, focus, wheel, or touch swipe
+    galleryTrack.addEventListener('mouseenter', () => { interactionPaused = true; });
+    galleryTrack.addEventListener('mouseleave', () => {
+      if (!isDragging) interactionPaused = false;
+    });
+    galleryTrack.addEventListener('focusin', () => { interactionPaused = true; });
+    galleryTrack.addEventListener('focusout', () => { interactionPaused = false; });
+    galleryTrack.addEventListener('touchstart', () => { interactionPaused = true; }, { passive: true });
+    galleryTrack.addEventListener('touchend', () => { pauseTemporarily(2200); }, { passive: true });
+    galleryTrack.addEventListener('wheel', () => { pauseTemporarily(2200); }, { passive: true });
+
+    // Click-and-drag support on desktop
+    galleryTrack.addEventListener('mousedown', (e) => {
+      isDragging = true;
+      interactionPaused = true;
+      dragStartX = e.pageX;
+      dragStartScroll = galleryTrack.scrollLeft;
+      galleryTrack.classList.add('is-dragging');
+    });
+
+    window.addEventListener('mousemove', (e) => {
+      if (!isDragging) return;
+      const dx = e.pageX - dragStartX;
+      galleryTrack.scrollLeft = dragStartScroll - dx;
+      updateProgressBar();
+    });
+
+    window.addEventListener('mouseup', () => {
+      if (!isDragging) return;
+      isDragging = false;
+      galleryTrack.classList.remove('is-dragging');
+      pauseTemporarily(1800);
+    });
+
+    galleryTrack.addEventListener('scroll', updateProgressBar, { passive: true });
+  }
+
   if (mobileToggle && primaryNav) {
-    mobileToggle.addEventListener('click', () => {
+    mobileToggle.addEventListener('click', (e) => {
+      e.stopPropagation();
       const isActive = primaryNav.classList.toggle('active');
+      mobileToggle.classList.toggle('active', isActive);
       mobileToggle.setAttribute('aria-expanded', isActive ? 'true' : 'false');
     });
 
     primaryNav.querySelectorAll('a').forEach(link => {
       link.addEventListener('click', () => {
-        primaryNav.classList.remove('active');
-        mobileToggle.setAttribute('aria-expanded', 'false');
+        closeMobileMenu();
       });
+    });
+
+    document.addEventListener('click', (e) => {
+      if (primaryNav.classList.contains('active') && !primaryNav.contains(e.target) && !mobileToggle.contains(e.target)) {
+        closeMobileMenu();
+      }
     });
   }
 
@@ -1184,6 +1506,45 @@ document.addEventListener('DOMContentLoaded', () => {
         scrollToAnchorTarget(targetEl);
       }
     });
+  });
+
+  // =========================================================================
+  // 11B. SUBTLE PROGRESSIVE SCROLL REVEAL FOR SECTIONS
+  // =========================================================================
+  const prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const revealTargets = document.querySelectorAll('main > section:not(#hero):not(.about-page-banner), .reveal-story');
+
+  if (!prefersReducedMotion && 'IntersectionObserver' in window && revealTargets.length > 0) {
+    revealTargets.forEach(el => el.classList.add('reveal-on-scroll'));
+
+    const revealObserver = new IntersectionObserver((entries, observer) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-revealed');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.06, rootMargin: '0px 0px -30px 0px' });
+
+    revealTargets.forEach(el => revealObserver.observe(el));
+  }
+
+  // =========================================================================
+  // 11C. CONFIGURABLE SOCIAL MEDIA LINKS (TikTok & LinkedIn)
+  // =========================================================================
+  document.querySelectorAll('.social-icon-configurable').forEach(link => {
+    const configuredUrl = (link.getAttribute('data-social-url') || '').trim();
+    if (configuredUrl) {
+      link.setAttribute('href', configuredUrl);
+      link.classList.remove('social-icon-pending');
+    } else {
+      link.classList.add('social-icon-pending');
+      link.addEventListener('click', (e) => {
+        e.preventDefault();
+        const platform = link.getAttribute('data-social-platform') || 'Social';
+        showToast(`${platform} profile coming soon.`);
+      });
+    }
   });
 
   // =========================================================================

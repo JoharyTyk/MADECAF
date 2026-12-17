@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>MADECAF — Discover Madagascar, One bean at a time | Fine Robusta Green Coffee B2B Sourcing</title>
+  <title>MADECAF | Discover Madagascar, One bean at a time | Fine Robusta Green Coffee B2B Sourcing</title>
   <meta name="description"
     content="Explore Malagasy Robusta green coffee for Malaysian coffee businesses. Sample-First B2B sourcing platform connecting Madagascar origin directly to specialty roasters in Malaysia.">
   <meta name="keywords"
@@ -13,7 +13,7 @@
 
   <!-- Open Graph / Meta Social -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="MADECAF — Discover Madagascar, One bean at a time">
+  <meta property="og:title" content="MADECAF: Discover Madagascar, One bean at a time">
   <meta property="og:description"
     content="B2B Robusta green coffee sourcing platform for Malaysian roasters. Sample-First cupping pouches delivered direct from origin.">
   <meta property="og:locale" content="en_GB">
@@ -30,7 +30,7 @@
     rel="stylesheet">
 
   <!-- Core Stylesheet -->
-  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/style.css?v=8">
 </head>
 
 <body class="bg-parchment text-botanical">
@@ -41,11 +41,10 @@
       <div class="announcement-content">
         <span class="badge-pulsing" aria-hidden="true"></span>
         <span class="announcement-text">
-          <strong>Direct Air Sourcing to Malaysia:</strong> Request 1kg / 5kg cupping sample pouches with expedited
-          courier to KL, Bangi &amp; Putrajaya.
+          Direct air sourcing to Malaysia: 1kg / 5kg coffee samples available.
         </span>
       </div>
-      <a href="#contact" class="announcement-link" id="announcementCta">
+      <a href="#catalogue" class="announcement-link" id="announcementCta">
         Inquire Sample Flights <span class="arrow" aria-hidden="true">&rarr;</span>
       </a>
     </div>
@@ -65,16 +64,75 @@
         </div>
       </a>
 
-      <!-- Desktop Nav Links -->
+      <!-- Desktop & Mobile Nav Links -->
       <ul class="nav-links" id="primaryNav">
-        <li><a href="#about" class="nav-link">About Us</a></li>
-        <li><a href="#catalogue" class="nav-link">Our products and services</a></li>
+        <li class="nav-item-dropdown" id="navAboutDropdown">
+          <button type="button" class="nav-link nav-dropdown-trigger" aria-expanded="false" aria-haspopup="true"
+            aria-controls="navAboutMenu">
+            <span>About Us</span>
+            <svg class="nav-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="4 6 8 10 12 6"></polyline>
+            </svg>
+          </button>
+          <ul class="nav-dropdown-menu" id="navAboutMenu" role="menu">
+            <li role="none"><a href="our-story.html" class="nav-dropdown-link" role="menuitem">Our Story</a></li>
+            <li role="none"><a href="why-madagascar.html" class="nav-dropdown-link" role="menuitem">Why Madagascar?</a>
+            </li>
+            <li role="none"><a href="journal.html" class="nav-dropdown-link" role="menuitem">MADECAF Journal</a></li>
+          </ul>
+        </li>
+        <li class="nav-item-dropdown" id="navProductsDropdown">
+          <button type="button" class="nav-link nav-dropdown-trigger" aria-expanded="false" aria-haspopup="true"
+            aria-controls="navProductsMenu">
+            <span>Products &amp; Services</span>
+            <svg class="nav-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="4 6 8 10 12 6"></polyline>
+            </svg>
+          </button>
+          <ul class="nav-dropdown-menu" id="navProductsMenu" role="menu">
+            <li role="none"><a href="#catalogue" class="nav-dropdown-link" role="menuitem">Coffee Collection</a></li>
+            <li role="none"><a href="#embeddedMatchmaker" class="nav-dropdown-link" role="menuitem">Coffee
+                Matchmaker</a></li>
+            <li role="none"><a href="#equipment" class="nav-dropdown-link" role="menuitem">Partner Equipment</a></li>
+          </ul>
+        </li>
         <li><a href="#model" class="nav-link">Value Chain</a></li>
-        <li><a href="#contact" class="nav-link">Reach us</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
       </ul>
 
       <!-- Action Group -->
       <div class="nav-actions">
+        <!-- Discreet Social Media Icons (Configure TikTok & LinkedIn URLs in data-social-url when available) -->
+        <div class="nav-social-group" aria-label="Social Media">
+          <a href="https://www.instagram.com/madecafmadagascar/" target="_blank" rel="noopener noreferrer"
+            class="nav-social-link" aria-label="MADECAF on Instagram" title="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+          </a>
+          <a href="#" data-social-platform="TikTok" data-social-url="" target="_blank" rel="noopener noreferrer"
+            class="nav-social-link social-icon-configurable" aria-label="MADECAF on TikTok (Coming soon)"
+            title="TikTok">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V8.94a6.33 6.33 0 0 0-.79-.05A6.34 6.34 0 0 0 3.15 15.2a6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.34-6.34V8.73a8.2 8.2 0 0 0 4.76 1.52V6.8a4.82 4.82 0 0 1-1-.11z" />
+            </svg>
+          </a>
+          <a href="#" data-social-platform="LinkedIn" data-social-url="" target="_blank" rel="noopener noreferrer"
+            class="nav-social-link social-icon-configurable" aria-label="MADECAF on LinkedIn (Coming soon)"
+            title="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+            </svg>
+          </a>
+        </div>
+
         <!-- Currency Badge -->
         <div class="currency-tag" title="Default Transaction Currency: Malaysian Ringgit">
           <span class="currency-flag" aria-hidden="true">🇲🇾</span>
@@ -116,11 +174,12 @@
 
   <main id="mainContent">
 
-    <!-- Hero Section (Full-Bleed Green Robusta Background & Progressive Botanical Veil) -->
+    <!-- Hero Section (Full-Bleed Colorful Madagascar Harvest Photography & Progressive Botanical Veil) -->
     <section class="hero-section hero-editorial-forest" id="hero">
-      <!-- Full-Width & Full-Height Green Coffee Beans Background -->
+      <!-- Full-Width & Full-Height Colorful Coffee Harvest Background -->
       <div class="hero-integrated-media" aria-hidden="true">
-        <img src="assets/images/highland-robusta-green.jpg" alt="Unroasted Malagasy green Robusta coffee beans"
+        <img src="assets/images/hero-madagascar-harvest.jpg"
+          alt="Ripe red and orange coffee cherries, green Robusta beans, dried beans and coffee leaves from Madagascar"
           class="hero-img-integrated">
       </div>
 
@@ -145,220 +204,108 @@
                   clip-rule="evenodd" />
               </svg>
             </a>
-            <a href="#catalogue" class="btn btn-outline" id="heroCtaSamples">
-              Request Samples
-            </a>
-            <a href="#about" class="apple-link" id="heroCtaModel">
-              Learn about our model <span class="chevron" aria-hidden="true">&rarr;</span>
+            <a href="our-story.html" class="btn-light-editorial" id="heroCtaAbout">
+              <span>Learn About Us</span>
             </a>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Section C: Cinematic Video Player (Apple Cinema Theater) -->
-    <section class="cinema-section" id="cinema">
+    <!-- Section 2: Immersive Cinema & Promotional Video Showcase (Reintroduced Original Video Slot) -->
+    <section class="cinema-section" id="cinema" aria-label="The Madagascar Origin Reel">
       <div class="container">
-
-        <div class="section-header text-center">
-          <h2 class="section-title">The Madagascar Origin Reel</h2>
+        <div class="cinema-header text-center">
+          <h2 class="cinema-title">The Madagascar Origin Reel</h2>
         </div>
 
-        <!-- Cinema Theater Frame -->
-        <div class="cinema-theater" id="cinemaTheater">
-          <!-- Animated Radial Backdrop Glow -->
+        <!-- Wide Immersive Video / Canvas Container (Ready for Future AI Promotional Video Drop-in) -->
+        <div class="cinema-theater" id="cinemaTheater" data-video-slot="madagascar-promo">
           <div class="cinema-glow" id="cinemaGlow" aria-hidden="true"></div>
 
           <div class="canvas-viewport-wrapper">
-            <!-- Dynamic 40s Canvas -->
-            <canvas id="cinemaCanvas" width="1280" height="720" role="img"
-              aria-label="Interactive 40-second cinematic film showing coffee origin in Madagascar, hand sorting, flight to Malaysia and cupping"></canvas>
+            <!--
+              PROMOTIONAL VIDEO DROP-IN SLOT:
+              To replace the interactive origin reel with your final AI promotional video,
+              place your file in assets/video/madecaf-promo.mp4 and uncomment the <video> tag below:
 
-            <!-- Scene Overlays & Topographic Grid -->
-            <div class="cinema-overlay" id="cinemaOverlay">
-              <!-- Top HUD -->
-              <div class="hud-top">
-                <div class="hud-badge">
-                  <span class="hud-rec-dot" aria-hidden="true"></span>
-                  <span class="hud-live-text">4K MASTER CINEMA — 40S SOURCE</span>
-                </div>
-                <div class="hud-scene-tag" id="hudSceneTag">SCENE 1 / 4 — TERROIR ORIGIN</div>
+              <video class="promo-video-player" autoplay muted loop playsinline controls
+                poster="assets/images/hero-madagascar-harvest.jpg">
+                <source src="assets/video/madecaf-promo.mp4" type="video/mp4">
+              </video>
+            -->
+            <canvas id="cinemaCanvas" width="1280" height="620"
+              aria-label="Animated story reel of Malagasy coffee origin, harvesting, sorting and cupping"></canvas>
+
+            <!-- Center Play Overlay (Shown Only When Paused) -->
+            <button type="button" class="canvas-play-center" id="canvasPlayCenter" aria-label="Play Origin Reel">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <polygon points="8 5 19 12 8 19 8 5"></polygon>
+              </svg>
+            </button>
+
+            <!-- Cinema Controls HUD -->
+            <div class="cinema-hud">
+              <div class="hud-top-row">
+                <span class="hud-scene-tag" id="hudSceneTag">SCENE 1 / 4: TERROIR &amp; INDIGENOUS CANOPY</span>
+                <span class="hud-timer" id="hudTimer">00:00 / 00:40</span>
               </div>
 
-              <!-- Center Big Play Button (when paused) -->
-              <button class="cinema-play-center" id="canvasPlayCenter" aria-label="Play Cinema Reel">
-                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path d="M8 5v14l11-7z" />
-                </svg>
-              </button>
-
-              <!-- Bottom HUD Controls -->
-              <div class="hud-bottom">
-
-                <!-- Scene Chapter Pills -->
-                <div class="hud-chapters" role="tablist" aria-label="Cinema Chapters">
-                  <button class="chapter-btn active" data-seek="0" role="tab" aria-selected="true" id="chap1">
-                    <span class="chap-idx">01</span> Origin Terroir
-                  </button>
-                  <button class="chapter-btn" data-seek="10" role="tab" aria-selected="false" id="chap2">
-                    <span class="chap-idx">02</span> Screen 18 Harvest
-                  </button>
-                  <button class="chapter-btn" data-seek="20" role="tab" aria-selected="false" id="chap3">
-                    <span class="chap-idx">03</span> Malaysia Air Corridor
-                  </button>
-                  <button class="chapter-btn" data-seek="30" role="tab" aria-selected="false" id="chap4">
-                    <span class="chap-idx">04</span> Cupping Experience
-                  </button>
+              <div class="hud-progress-bar" id="progressBarContainer" role="progressbar" aria-label="Video timeline">
+                <div class="hud-progress-fill" id="progressBarFill">
+                  <span class="hud-progress-handle" id="progressHandle"></span>
                 </div>
+              </div>
 
-                <!-- Apple Progress Bar -->
-                <div class="progress-container" id="progressBarContainer" role="slider" aria-label="Video Progress"
-                  aria-valuemin="0" aria-valuemax="40" aria-valuenow="0" tabindex="0">
-                  <div class="progress-track">
-                    <div class="progress-bar-fill" id="progressBarFill"></div>
-                    <div class="progress-handle" id="progressHandle"></div>
+              <div class="hud-bottom-row">
+                <div class="hud-left-controls">
+                  <button type="button" class="hud-btn" id="hudPlayToggle" aria-label="Play or pause origin reel">
+                    <svg class="icon-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <polygon points="6 4 20 12 6 20 6 4"></polygon>
+                    </svg>
+                    <svg class="icon-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <rect x="6" y="4" width="4" height="16"></rect>
+                      <rect x="14" y="4" width="4" height="16"></rect>
+                    </svg>
+                  </button>
+
+                  <div class="hud-chapters" role="tablist" aria-label="Reel Chapters">
+                    <button type="button" class="chapter-btn active" data-seek="0" role="tab" aria-selected="true">01
+                      Origin</button>
+                    <button type="button" class="chapter-btn" data-seek="10" role="tab" aria-selected="false">02
+                      Harvest</button>
+                    <button type="button" class="chapter-btn" data-seek="20" role="tab" aria-selected="false">03
+                      Roasting</button>
+                    <button type="button" class="chapter-btn" data-seek="30" role="tab" aria-selected="false">04
+                      Cupping</button>
                   </div>
                 </div>
 
-                <!-- HUD Status Row -->
-                <div class="hud-controls-row">
-                  <div class="hud-time-group">
-                    <button class="hud-play-toggle" id="hudPlayToggle" aria-label="Toggle Play Pause">
-                      <svg class="icon-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                        <path d="M8 5v14l11-7z" />
-                      </svg>
-                      <svg class="icon-pause" viewBox="0 0 24 24" fill="currentColor" style="display:none;"
-                        aria-hidden="true">
-                        <path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z" />
-                      </svg>
-                    </button>
-                    <span class="hud-timer" id="hudTimer">00:00 / 00:40</span>
-                  </div>
-
-                  <div class="hud-meta">
-                    <span class="hud-coords">MANANJARY, SAMBIRANO &amp; MASOMELOKA</span>
-                    <button class="hud-fullscreen-btn" id="hudFullscreen" aria-label="Toggle Theater Fullscreen">
-                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                        stroke-linejoin="round" aria-hidden="true">
-                        <path
-                          d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3" />
-                      </svg>
-                    </button>
-                  </div>
-                </div>
-
+                <button type="button" class="hud-btn" id="hudFullscreen" aria-label="Toggle fullscreen">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <polyline points="9 21 3 21 3 15"></polyline>
+                    <line x1="21" y1="3" x2="14" y2="10"></line>
+                    <line x1="3" y1="21" x2="10" y2="14"></line>
+                  </svg>
+                </button>
               </div>
             </div>
           </div>
         </div>
-
       </div>
     </section>
 
-    <!-- Section D: About Us Editorial Section (Origin, Malaysia Market & Global Vision) -->
-    <section class="about-section section-forest-botanical" id="about">
-      <div class="container">
-
-        <div class="section-header text-center about-section-header">
-          <span class="section-eyebrow">ABOUT MADECAF</span>
-          <h2 class="section-title">Origin-Focused Malagasy Coffee Sourcing</h2>
-          <p class="section-sub">
-            Introducing the diversity, processing craft and potential of Madagascar’s Robusta green coffee to
-            professional buyers in Malaysia.
-          </p>
-        </div>
-
-        <!-- Editorial Grid: Top Row (Our Background 8 cols + USP 4 cols) & Bottom Row (Mission, Vision, Target Clientele) -->
-        <div class="bento-grid about-editorial-grid">
-
-          <!-- Card 1: OUR BACKGROUND (Dominant Left Block — 8 Columns) -->
-          <article class="bento-card bento-col-8 bento-bg-espresso about-card-background">
-            <div class="bento-badge">OUR BACKGROUND</div>
-            <h3 class="bento-title">Bringing the Diversity of Malagasy Robusta to the Malaysian Market</h3>
-            <p class="bento-text">
-              MADECAF is a B2B coffee sourcing business concept focused on bringing Malagasy Robusta green coffee to
-              professional buyers in Malaysia. With a focus on origin, processing methods and coffee quality, MADECAF
-              aims to introduce the diversity and potential of Madagascar's coffee to the Malaysian market.
-            </p>
-          </article>
-
-          <!-- Card 2: UNIQUE SELLING PROPOSITION (Complementary Right Block — 4 Columns) -->
-          <article class="bento-card bento-col-4 bento-terracotta about-card-usp">
-            <div class="bento-badge badge-usp">UNIQUE SELLING PROPOSITION</div>
-            <h3 class="bento-title">The Character of Malagasy Robusta</h3>
-            <p class="bento-text">
-              Discover the character of Malagasy Robusta through origin-focused sourcing, different processing methods
-              and coffee profiles designed for professional buyers.
-            </p>
-          </article>
-
-          <!-- Card 3: OUR MISSION (Bottom Left — 4 Columns) -->
-          <article class="bento-card bento-col-4 bento-card-ivory about-card-pillar">
-            <div class="bento-badge">OUR MISSION</div>
-            <h3 class="bento-title">Establishing Malagasy Robusta in Malaysia</h3>
-            <p class="bento-text">
-              To establish Malagasy Robusta coffee in the Malaysian market by providing professional coffee businesses
-              with access to coffee sourced from Madagascar, supported by clear product information and tailored
-              sourcing solutions.
-            </p>
-          </article>
-
-          <!-- Card 4: OUR VISION (Bottom Center — 4 Columns) -->
-          <article class="bento-card bento-col-4 bento-card-ivory about-card-pillar">
-            <div class="bento-badge">OUR VISION</div>
-            <h3 class="bento-title">Promoting Malagasy Coffee Internationally</h3>
-            <p class="bento-text">
-              To promote the recognition of Malagasy coffee internationally, highlighting its origin, diversity and
-              potential while building opportunities in global coffee markets.
-            </p>
-          </article>
-
-          <!-- Card 5: TARGET CLIENTELE (Bottom Right — 4 Columns) -->
-          <article class="bento-card bento-col-4 bento-card-ivory about-card-pillar about-card-clientele">
-            <div class="bento-badge">TARGET CLIENTELE</div>
-            <h3 class="bento-title">Who We Work With</h3>
-            <ul class="customer-list about-clientele-list">
-              <li>
-                <div class="clientele-item-body">
-                  <strong>Malaysian coffee roasters</strong>
-                  <span>Looking for distinctive Malagasy green Robusta for single-origin roasts or signature blends.</span>
-                </div>
-              </li>
-              <li>
-                <div class="clientele-item-body">
-                  <strong>Independent caf&eacute;s</strong>
-                  <span>Exploring characterful coffee origins and processing profiles to differentiate their menu.</span>
-                </div>
-              </li>
-              <li>
-                <div class="clientele-item-body">
-                  <strong>Coffee businesses and distributors</strong>
-                  <span>Seeking structured product information and tailored sourcing options from Madagascar.</span>
-                </div>
-              </li>
-            </ul>
-          </article>
-
-        </div>
-
-      </div>
-    </section>
-
-    <!-- Section E: Products & Services -->
+    <!-- Section 3: Our Coffee Collection -->
     <section class="catalogue-section" id="catalogue">
       <div class="container">
 
         <div class="section-header text-center">
-          <span class="section-eyebrow">PRODUCTS &amp; SERVICES</span>
-          <h2 class="section-title">Our Products &amp; Services</h2>
+          <h2 class="section-title">Our Coffee Collection</h2>
           <p class="section-sub">
-            Explore our green coffee collection from Madagascar, tailored sourcing solutions, and partner roasting
-            equipment.
+            Explore our unroasted Malagasy Robusta green coffee lots and select your preferred sourcing format.
           </p>
-
-          <div style="margin-top: 1.5rem; margin-bottom: 0.5rem;">
-            <h3 class="catalogue-subtitle">Our Coffee Collection</h3>
-          </div>
 
           <!-- Tab Filter -->
           <div class="catalogue-tabs" role="tablist" aria-label="Coffee Filter Tabs">
@@ -379,8 +326,8 @@
             <div class="product-tag-float">Natural (Dry Process)</div>
 
             <div class="product-visual">
-              <img src="assets/images/highland-robusta-green.jpg"
-                alt="Highland Robusta unroasted green coffee beans from Madagascar" class="product-bean-photo">
+              <img src="assets/images/product-natural-robusta.png"
+                alt="Highland Robusta Natural dry-process coffee cherries from Madagascar" class="product-bean-photo">
             </div>
 
             <div class="product-body">
@@ -390,13 +337,6 @@
               <p class="product-desc">
                 Full-bodied with earthy notes, suitable for everyday coffee blends.
               </p>
-
-              <!-- Technical Attributes Matrix -->
-              <div class="cupping-badges">
-                <span class="spec-pill">Origin: Madagascar</span>
-                <span class="spec-pill">Type: Green Robusta</span>
-                <span class="spec-pill">Process: Natural (Dry Process)</span>
-              </div>
 
               <!-- Format Selector -->
               <div class="format-selector" data-base-price="80.00" data-base-name="Highland Robusta">
@@ -441,8 +381,8 @@
             <div class="product-tag-float">Washed (Wet Process)</div>
 
             <div class="product-visual">
-              <img src="assets/images/select-robusta-green.jpg"
-                alt="Select Robusta unroasted green coffee beans from Madagascar" class="product-bean-photo">
+              <img src="assets/images/product-washed-robusta.png"
+                alt="Select Robusta Washed wet-process green coffee beans from Madagascar" class="product-bean-photo">
             </div>
 
             <div class="product-body">
@@ -452,13 +392,6 @@
               <p class="product-desc">
                 A balanced coffee option for roasters seeking a versatile Robusta with a distinctive Malagasy origin.
               </p>
-
-              <!-- Technical Attributes Matrix -->
-              <div class="cupping-badges">
-                <span class="spec-pill">Origin: Madagascar</span>
-                <span class="spec-pill">Type: Green Robusta</span>
-                <span class="spec-pill">Process: Washed (Wet Process)</span>
-              </div>
 
               <!-- Format Selector -->
               <div class="format-selector" data-base-price="80.00" data-base-name="Select Robusta">
@@ -503,8 +436,8 @@
             <div class="product-tag-float">Honey Process</div>
 
             <div class="product-visual">
-              <img src="assets/images/signature-robusta-green.jpg"
-                alt="Signature Robusta unroasted green coffee beans from Madagascar" class="product-bean-photo">
+              <img src="assets/images/product-honey-robusta.png"
+                alt="Signature Robusta Honey-process coffee beans drying in Madagascar" class="product-bean-photo">
             </div>
 
             <div class="product-body">
@@ -514,13 +447,6 @@
               <p class="product-desc">
                 A distinctive specialty option for roasters exploring different processing methods and signature blends.
               </p>
-
-              <!-- Technical Attributes Matrix -->
-              <div class="cupping-badges">
-                <span class="spec-pill">Origin: Madagascar</span>
-                <span class="spec-pill">Type: Green Robusta</span>
-                <span class="spec-pill">Process: Honey Process</span>
-              </div>
 
               <!-- Format Selector -->
               <div class="format-selector" data-base-price="80.00" data-base-name="Signature Robusta">
@@ -562,23 +488,158 @@
 
         </div>
 
-        <!-- Companion Bento Grid: Personalised Sourcing (with embedded Matchmaker) & Equipment -->
-        <div class="services-bento-grid">
+      </div>
+    </section>
+
+    <!-- Section 4: Full-Bleed Editorial Introduction to Madagascar Origin & Heritage -->
+    <section class="origin-split-section" id="origin-intro">
+      <div class="origin-split-wrapper">
+        <div class="origin-split-media">
+          <img src="assets/images/madagascar-origin-hero.jpg"
+            alt="Coffee trees growing under native canopies in Madagascar" class="origin-split-img" loading="lazy">
+        </div>
+        <div class="origin-split-content reveal-story">
+          <h2 class="origin-split-title">A Coffee Heritage Shaped by Madagascar’s Landscapes</h2>
+          <p class="origin-split-text">
+            Across Mananjary, Sambirano and Masomeloka, Robusta coffee is cultivated within Madagascar’s agricultural
+            traditions and diverse microclimates. Explore the geography, regions and origin story behind MADECAF.
+          </p>
+          <div class="origin-split-actions">
+            <a href="why-madagascar.html" class="btn-light-editorial">
+              <span>Why Madagascar?</span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+            <a href="our-story.html#community-life" class="origin-split-secondary-link">Coffee, Community &amp; Everyday
+              Life</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section G: 4-Step Illustrated Horizontal Value Chain Timeline -->
+    <section class="model-section value-chain-timeline-section" id="model">
+      <div class="container">
+
+        <div class="section-header text-center">
+          <h2 class="section-title">From Malagasy Canopy to Malaysian Roasters</h2>
+        </div>
+
+        <!-- Horizontal Illustrated 4-Step Timeline (Exact 4 MADECAF Steps) -->
+        <ol class="vc-timeline">
+          <!-- Step 1: Origin & Harvesting -->
+          <li class="vc-step reveal-story">
+            <div class="vc-step-top">
+              <div class="vc-step-illustration">
+                <img src="assets/images/value-chain-01-origin.svg"
+                  alt="Editorial illustration of Madagascar Robusta coffee branches, ripe cherries and harvest basket"
+                  class="vc-illust-img" loading="lazy">
+              </div>
+              <div class="vc-connector" aria-hidden="true">
+                <svg viewBox="0 0 64 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <line x1="2" y1="8" x2="56" y2="8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" />
+                  <polyline points="50 3 57 8 50 13" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+              </div>
+            </div>
+            <div class="vc-step-copy">
+              <h3 class="vc-step-title">Origin &amp; Harvesting</h3>
+              <p class="vc-step-desc">
+                Green Robusta cherries are harvested by partner producers across Mananjary, Sambirano and Masomeloka.
+              </p>
+            </div>
+          </li>
+
+          <!-- Step 2: Processing & Quality Control -->
+          <li class="vc-step reveal-story">
+            <div class="vc-step-top">
+              <div class="vc-step-illustration">
+                <img src="assets/images/value-chain-02-processing.svg"
+                  alt="Editorial illustration of raised bamboo coffee drying bed, green Robusta beans and grading sieve"
+                  class="vc-illust-img" loading="lazy">
+              </div>
+              <div class="vc-connector" aria-hidden="true">
+                <svg viewBox="0 0 64 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <line x1="2" y1="8" x2="56" y2="8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" />
+                  <polyline points="50 3 57 8 50 13" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+              </div>
+            </div>
+            <div class="vc-step-copy">
+              <h3 class="vc-step-title">Processing &amp; Quality Control</h3>
+              <p class="vc-step-desc">
+                Beans are dried, sorted, and checked at origin according to agreed quality specifications.
+              </p>
+            </div>
+          </li>
+
+          <!-- Step 3: Sample Evaluation -->
+          <li class="vc-step reveal-story">
+            <div class="vc-step-top">
+              <div class="vc-step-illustration">
+                <img src="assets/images/value-chain-03-evaluation.svg"
+                  alt="Editorial illustration of green coffee sample pouch, green bean tray, cupping bowl and brass spoon"
+                  class="vc-illust-img" loading="lazy">
+              </div>
+              <div class="vc-connector" aria-hidden="true">
+                <svg viewBox="0 0 64 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <line x1="2" y1="8" x2="56" y2="8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" />
+                  <polyline points="50 3 57 8 50 13" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+              </div>
+            </div>
+            <div class="vc-step-copy">
+              <h3 class="vc-step-title">Sample Evaluation</h3>
+              <p class="vc-step-desc">
+                1 kg and 5 kg samples are dispatched to Malaysian roasters for testing before larger orders.
+              </p>
+            </div>
+          </li>
+
+          <!-- Step 4: Delivery to Malaysia -->
+          <li class="vc-step reveal-story">
+            <div class="vc-step-top">
+              <div class="vc-step-illustration">
+                <img src="assets/images/value-chain-04-delivery.svg"
+                  alt="Editorial illustration of export jute green coffee sack and maritime cargo ship heading to Malaysia"
+                  class="vc-illust-img" loading="lazy">
+              </div>
+            </div>
+            <div class="vc-step-copy">
+              <h3 class="vc-step-title">Delivery to Malaysia</h3>
+              <p class="vc-step-desc">
+                Approved orders are shipped to buyers in Malaysia according to scheduled logistics arrangements.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Section 6: Coffee Matchmaker -->
+    <section class="matchmaker-standalone-section" id="matchmaker-section">
+      <div class="container">
+        <!-- Horizontal Stacked Services: Personalised Sourcing (with Matchmaker) then Coffee Equipment -->
+        <div class="services-bento-grid services-stacked-layout">
 
           <!-- Service 1: Personalised Coffee Sourcing (with embedded Coffee Matchmaker) -->
-          <article class="service-card service-card-featured" id="serviceSourcingCard">
-            <div class="service-photo-wrap">
-              <img src="assets/images/sourcing-evaluation.jpg"
-                alt="Professional green coffee sample evaluation and cupping inspection" class="service-card-photo">
-            </div>
+          <article class="service-card service-card-featured service-card-horizontal" id="serviceSourcingCard">
+            <div class="service-horizontal-lead">
+              <div class="service-photo-wrap">
+                <img src="assets/images/coffee-matchmaker-visual.jpg"
+                  alt="Madagascar coffee highlands with green coffee beans, ripe cherries and Coffee Matchmaker icons"
+                  class="service-card-photo">
+              </div>
 
-            <div class="service-card-header">
-              <span class="service-badge">QUALITATIVE SOURCING TOOL</span>
-              <h3 class="service-title">Personalised Coffee Sourcing</h3>
-              <p class="service-desc">
-                Define your qualitative cup preferences below. MADECAF organises your criteria into a clear sourcing
-                brief and reviews suitable Malagasy coffee options with you.
-              </p>
+              <div class="service-card-header">
+                <h3 class="service-title">Personalised Coffee Sourcing</h3>
+                <p class="service-desc">
+                  Define your qualitative cup preferences below. MADECAF organises your criteria into a clear sourcing
+                  brief and reviews suitable Malagasy coffee options with you.
+                </p>
+              </div>
             </div>
 
             <!-- Embedded Coffee Matchmaker (Qualitative Preferences Only) -->
@@ -591,8 +652,7 @@
                 Coffee Matchmaker
               </div>
               <p class="matchmaker-embedded-sub">
-                Select your target sensory and roasting parameters to generate your <strong>Custom Sourcing
-                  Brief</strong>:
+                Tell us what you look for in a coffee. We&rsquo;ll help shape your preferences into a sourcing brief.
               </p>
 
               <form id="matchmakerForm" class="matchmaker-embedded-form">
@@ -650,22 +710,147 @@
                     </select>
                   </div>
 
-                  <!-- 6. Flavour preferences -->
+                  <!-- 6. Estimated Budget (RM) -->
+                  <div class="filter-step-mini">
+                    <label class="crit-label-small" for="critBudget">Estimated Budget (RM)</label>
+                    <input type="number" id="critBudget" class="select-apple matchmaker-num-input" min="0" step="any"
+                      placeholder="e.g. 2500">
+                  </div>
+
+                  <!-- 7. Desired Quantity (kg) -->
+                  <div class="filter-step-mini">
+                    <label class="crit-label-small" for="critQuantity">Desired Quantity (kg)</label>
+                    <input type="number" id="critQuantity" class="select-apple matchmaker-num-input" min="1" step="any"
+                      placeholder="e.g. 60">
+                  </div>
+
+                  <!-- 8. Desired Flavour Notes (Compact Multi-Select Dropdown by Category + Custom Note) -->
                   <div class="filter-step-mini filter-step-full">
-                    <span class="crit-label-small" id="flavourGroupLabel">Flavour Preferences (Select one or
-                      more)</span>
-                    <div class="flavour-pills-group" id="flavourPillsGroup" role="group"
-                      aria-labelledby="flavourGroupLabel">
-                      <button type="button" class="flavour-pill active" data-flavour="Chocolate"
-                        aria-pressed="true">Chocolate</button>
-                      <button type="button" class="flavour-pill active" data-flavour="Nutty"
-                        aria-pressed="true">Nutty</button>
-                      <button type="button" class="flavour-pill" data-flavour="Earthy"
-                        aria-pressed="false">Earthy</button>
-                      <button type="button" class="flavour-pill" data-flavour="Fruity"
-                        aria-pressed="false">Fruity</button>
-                      <button type="button" class="flavour-pill" data-flavour="Sweet"
-                        aria-pressed="false">Sweet</button>
+                    <span class="crit-label-small" id="flavourGroupLabel">Desired Flavour Notes</span>
+                    <div class="flavour-dropdown" id="flavourDropdown">
+                      <button type="button" class="select-apple flavour-dropdown-trigger" id="flavourDropdownTrigger"
+                        aria-haspopup="listbox" aria-expanded="false"
+                        aria-labelledby="flavourGroupLabel flavourDropdownSummary">
+                        <span class="flavour-dropdown-summary" id="flavourDropdownSummary">Almond, Dark
+                          Chocolate</span>
+                        <svg class="flavour-dropdown-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor"
+                          stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                          <polyline points="4 6 8 10 12 6"></polyline>
+                        </svg>
+                      </button>
+
+                      <!-- Removable Selected Chips Summary -->
+                      <div class="flavour-selected-tags" id="flavourSelectedTags" aria-live="polite"></div>
+
+                      <!-- Dropdown Panel Organized by Category -->
+                      <div class="flavour-dropdown-panel" id="flavourDropdownPanel" role="region"
+                        aria-label="Select desired flavour notes by category">
+                        <div class="flavour-dropdown-scroll">
+                          <div class="flavour-cat-group">
+                            <div class="flavour-cat-heading">Fruity</div>
+                            <div class="flavour-check-grid">
+                              <label class="flavour-check-item"><input type="checkbox"
+                                  value="Citrus"><span>Citrus</span></label>
+                              <label class="flavour-check-item"><input type="checkbox"
+                                  value="Berry"><span>Berry</span></label>
+                              <label class="flavour-check-item"><input type="checkbox" value="Red Fruits"><span>Red
+                                  Fruits</span></label>
+                              <label class="flavour-check-item"><input type="checkbox"
+                                  value="Tropical Fruits"><span>Tropical Fruits</span></label>
+                              <label class="flavour-check-item"><input type="checkbox" value="Dried Fruits"><span>Dried
+                                  Fruits</span></label>
+                            </div>
+                          </div>
+
+                          <div class="flavour-cat-group">
+                            <div class="flavour-cat-heading">Sweet</div>
+                            <div class="flavour-check-grid">
+                              <label class="flavour-check-item"><input type="checkbox"
+                                  value="Caramel"><span>Caramel</span></label>
+                              <label class="flavour-check-item"><input type="checkbox"
+                                  value="Honey"><span>Honey</span></label>
+                              <label class="flavour-check-item"><input type="checkbox" value="Brown Sugar"><span>Brown
+                                  Sugar</span></label>
+                              <label class="flavour-check-item"><input type="checkbox"
+                                  value="Vanilla"><span>Vanilla</span></label>
+                            </div>
+                          </div>
+
+                          <div class="flavour-cat-group">
+                            <div class="flavour-cat-heading">Nutty</div>
+                            <div class="flavour-check-grid">
+                              <label class="flavour-check-item"><input type="checkbox" value="Almond"
+                                  checked><span>Almond</span></label>
+                              <label class="flavour-check-item"><input type="checkbox"
+                                  value="Hazelnut"><span>Hazelnut</span></label>
+                              <label class="flavour-check-item"><input type="checkbox"
+                                  value="Peanut"><span>Peanut</span></label>
+                            </div>
+                          </div>
+
+                          <div class="flavour-cat-group">
+                            <div class="flavour-cat-heading">Chocolate</div>
+                            <div class="flavour-check-grid">
+                              <label class="flavour-check-item"><input type="checkbox" value="Dark Chocolate"
+                                  checked><span>Dark Chocolate</span></label>
+                              <label class="flavour-check-item"><input type="checkbox" value="Milk Chocolate"><span>Milk
+                                  Chocolate</span></label>
+                              <label class="flavour-check-item"><input type="checkbox"
+                                  value="Cocoa"><span>Cocoa</span></label>
+                            </div>
+                          </div>
+
+                          <div class="flavour-cat-group">
+                            <div class="flavour-cat-heading">Floral</div>
+                            <div class="flavour-check-grid">
+                              <label class="flavour-check-item"><input type="checkbox"
+                                  value="Jasmine"><span>Jasmine</span></label>
+                              <label class="flavour-check-item"><input type="checkbox" value="Floral Notes"><span>Floral
+                                  Notes</span></label>
+                            </div>
+                          </div>
+
+                          <div class="flavour-cat-group">
+                            <div class="flavour-cat-heading">Spicy</div>
+                            <div class="flavour-check-grid">
+                              <label class="flavour-check-item"><input type="checkbox"
+                                  value="Cinnamon"><span>Cinnamon</span></label>
+                              <label class="flavour-check-item"><input type="checkbox"
+                                  value="Clove"><span>Clove</span></label>
+                              <label class="flavour-check-item"><input type="checkbox"
+                                  value="Pepper"><span>Pepper</span></label>
+                            </div>
+                          </div>
+
+                          <div class="flavour-cat-group">
+                            <div class="flavour-cat-heading">Other</div>
+                            <div class="flavour-check-grid">
+                              <label class="flavour-check-item"><input type="checkbox"
+                                  value="Earthy"><span>Earthy</span></label>
+                              <label class="flavour-check-item"><input type="checkbox"
+                                  value="Woody"><span>Woody</span></label>
+                              <label class="flavour-check-item"><input type="checkbox"
+                                  value="Herbal"><span>Herbal</span></label>
+                            </div>
+                          </div>
+
+                          <div class="flavour-custom-row">
+                            <label for="critFlavourOther" class="flavour-cat-heading">Custom Flavour
+                              Note</label>
+                            <div class="flavour-custom-input-group">
+                              <input type="text" id="critFlavourOther" class="form-input flavour-other-input"
+                                placeholder="Add a custom note (e.g. molasses)...">
+                              <button type="button" class="btn-flavour-add" id="btnAddCustomFlavour">Add</button>
+                            </div>
+                          </div>
+                        </div>
+
+                        <div class="flavour-dropdown-footer">
+                          <button type="button" class="flavour-clear-btn" id="btnClearFlavours">Clear
+                            all</button>
+                          <button type="button" class="flavour-done-btn" id="btnDoneFlavours">Done</button>
+                        </div>
+                      </div>
                     </div>
                   </div>
                 </div>
@@ -679,15 +864,17 @@
               <div class="match-result-box" id="matchResult" style="display: none;">
                 <div class="match-result-header">
                   <span class="match-result-title" id="resultCoffeeName">Custom Sourcing Brief</span>
-                  <span class="match-result-tag" id="resultProcess">Qualitative Profile</span>
+                  <div class="match-result-header-actions">
+                    <span class="match-result-tag" id="resultProcess">Qualitative Profile</span>
+                    <button type="button" class="btn-close-brief" id="btnCloseBrief"
+                      aria-label="Close Custom Sourcing Brief" title="Close">
+                      <span aria-hidden="true">&times;</span>
+                    </button>
+                  </div>
                 </div>
                 <div class="brief-summary-grid" id="briefSummaryGrid">
-                  <!-- Populated dynamically with the 6 qualitative criteria -->
+                  <!-- Populated dynamically with the 8 sourcing brief criteria -->
                 </div>
-                <p class="match-benchmark-note" id="resultBenchmarkNote">
-                  This brief organises your qualitative preferences. Share it with MADECAF via the contact section below
-                  so our team can examine suitable sourcing possibilities with you.
-                </p>
                 <div class="match-result-actions">
                   <button type="button" class="btn btn-primary btn-sm btn-block" id="btnApplyMatchToSourcing">
                     Send Brief via Contact Form &rarr;
@@ -697,270 +884,96 @@
             </div>
           </article>
 
-          <!-- Service 2: Coffee Equipment & Accessories -->
-          <article class="service-card" id="serviceEquipmentCard">
-            <div class="service-photo-wrap">
-              <img src="assets/images/sample-roaster.jpg"
-                alt="Specialty coffee roastery equipment and partner accessories" class="service-card-photo">
-            </div>
-
-            <div class="service-card-header">
-              <span class="service-badge">EQUIPMENT PARTNERS</span>
-              <h3 class="service-title">Coffee Equipment &amp; Accessories</h3>
-              <p class="service-desc">
-                Explore coffee equipment and accessories from partner brands to support your sample evaluation,
-                roasting, and preparation needs.
-              </p>
-            </div>
-            <div>
-              <div class="service-pricing-box">
-                <div class="service-pricing-label">Partner Pricing</div>
-                <div class="service-pricing-val">Prices are set by the partner and displayed on the partner's website.
-                </div>
-                <p class="service-revenue-note">MADECAF may earn affiliate commissions from qualifying purchases through
-                  affiliate links.</p>
-              </div>
-              <a href="#equipment" class="btn btn-outline btn-block" id="btnExploreEquipment">
-                Explore Equipment
-              </a>
-            </div>
-          </article>
-
         </div>
 
       </div>
     </section>
 
-    <!-- Dedicated Coffee Equipment & Accessories Section (Rich Espresso & Terracotta Contrast) -->
-    <section class="equipment-section section-espresso-contrast" id="equipment">
+    <!-- Dedicated Coffee Equipment & Accessories Section (Compact 3-Column Grid) -->
+    <section class="equipment-section equipment-editorial-section" id="equipment">
       <div class="container">
         <div class="section-header text-center">
-          <div class="botanical-ornament" aria-hidden="true">
-            <svg viewBox="0 0 120 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path d="M10 12H45M75 12H110" stroke="currentColor" stroke-width="1" stroke-linecap="round"
-                opacity="0.6" />
-              <path d="M60 4C55 8 55 16 60 20C65 16 65 8 60 4Z" stroke="currentColor" stroke-width="1.3" />
-              <circle cx="50" cy="12" r="2.2" fill="currentColor" />
-              <circle cx="70" cy="12" r="2.2" fill="currentColor" />
-            </svg>
-          </div>
-          <span class="section-eyebrow">PARTNER ACCESSORIES &amp; HARDWARE</span>
           <h2 class="section-title">Coffee Equipment &amp; Accessories</h2>
           <p class="section-sub">
-            Explore coffee equipment and accessories from selected partner brands to support your coffee preparation and
+            Explore coffee equipment and accessories to support your coffee preparation and
             roasting needs.
-          </p>
-          <p class="service-revenue-note" style="margin-top: 0.5rem;">
-            MADECAF may earn affiliate commissions from qualifying purchases through affiliate links. Prices are set by
-            the partner and displayed on the partner's website.
           </p>
         </div>
 
-        <div class="equipment-grid">
-          <!-- Equipment Card 1: Sample Roasters -->
-          <article class="equipment-card">
-            <div class="equipment-card-media">
-              <img src="assets/images/sample-roaster.jpg" alt="Sample roaster for testing coffee samples"
+        <div class="equipment-compact-grid">
+          <!-- Equipment 1: Sample Roasters -->
+          <article class="equipment-compact-item">
+            <div class="equipment-compact-media">
+              <img src="assets/images/sample-roaster-studio.jpg" alt="Compact professional coffee sample roaster"
                 class="equipment-card-img" loading="lazy">
             </div>
-            <div class="equipment-card-content">
-              <span class="equipment-badge-slot">Partner Slot &mdash; Sample Roasters</span>
+            <div class="equipment-compact-content">
               <h3 class="equipment-card-title">Sample Roasters</h3>
               <p class="equipment-card-desc">
                 Compact sample roasters used to test coffee samples, evaluate bean batches, and develop roast profiles
                 before larger production.
               </p>
-              <p class="equipment-partner-notice">
-                Pricing and specifications displayed on partner website.
-              </p>
+              <a href="equipment-demo.html?category=sample-roasters" target="_blank" rel="noopener noreferrer"
+                class="btn btn-outline equipment-partner-cta">
+                View on Partner Website <span aria-hidden="true">&rarr;</span>
+              </a>
             </div>
-            <button type="button" class="btn btn-outline btn-block btn-partner-link" data-partner-slot="sample-roaster">
-              View on Partner Website
-            </button>
           </article>
 
-          <!-- Equipment Card 2: Commercial Grinders -->
-          <article class="equipment-card">
-            <div class="equipment-card-media">
-              <img src="assets/images/commercial-grinder.jpg" alt="Commercial grinder for roastery and cupping"
+          <!-- Equipment 2: Commercial Grinders -->
+          <article class="equipment-compact-item">
+            <div class="equipment-compact-media">
+              <img src="assets/images/commercial-grinder.jpg" alt="Professional commercial coffee grinder"
                 class="equipment-card-img" loading="lazy">
             </div>
-            <div class="equipment-card-content">
-              <span class="equipment-badge-slot">Partner Slot &mdash; Commercial Grinders</span>
+            <div class="equipment-compact-content">
               <h3 class="equipment-card-title">Commercial Grinders</h3>
               <p class="equipment-card-desc">
                 Professional grinders designed to grind beans with consistent particle size for cupping evaluation,
                 espresso, and filter brewing.
               </p>
-              <p class="equipment-partner-notice">
-                Pricing and specifications displayed on partner website.
-              </p>
+              <a href="equipment-demo.html?category=commercial-grinders" target="_blank" rel="noopener noreferrer"
+                class="btn btn-outline equipment-partner-cta">
+                View on Partner Website <span aria-hidden="true">&rarr;</span>
+              </a>
             </div>
-            <button type="button" class="btn btn-outline btn-block btn-partner-link"
-              data-partner-slot="precision-grinder">
-              View on Partner Website
-            </button>
           </article>
 
-          <!-- Equipment Card 3: Brewing and Espresso Equipment -->
-          <article class="equipment-card">
-            <div class="equipment-card-media">
-              <img src="assets/images/brewing-espresso.jpg" alt="Commercial espresso machine and brewing equipment"
+          <!-- Equipment 3: Brewing and Espresso Equipment -->
+          <article class="equipment-compact-item">
+            <div class="equipment-compact-media">
+              <img src="assets/images/espresso-machine-studio.jpg" alt="Professional commercial espresso machine"
                 class="equipment-card-img" loading="lazy">
             </div>
-            <div class="equipment-card-content">
-              <span class="equipment-badge-slot">Partner Slot &mdash; Brewing &amp; Espresso</span>
+            <div class="equipment-compact-content">
               <h3 class="equipment-card-title">Brewing and Espresso Equipment</h3>
               <p class="equipment-card-desc">
                 Commercial espresso machines and brewing equipment for temperature stability and balanced extraction in
                 roasteries and coffee businesses.
               </p>
-              <p class="equipment-partner-notice">
-                Pricing and specifications displayed on partner website.
-              </p>
-            </div>
-            <button type="button" class="btn btn-outline btn-block btn-partner-link"
-              data-partner-slot="espresso-system">
-              View on Partner Website
-            </button>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Section G: 4-Step Editorial Value Chain (Madagascar to Malaysia Journey) -->
-    <section class="model-section section-value-chain" id="model">
-      <div class="container">
-
-        <div class="section-header text-center">
-          <div class="botanical-ornament" aria-hidden="true">
-            <svg viewBox="0 0 120 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path d="M10 12H45M75 12H110" stroke="currentColor" stroke-width="1" stroke-linecap="round"
-                opacity="0.6" />
-              <path d="M60 4C55 8 55 16 60 20C65 16 65 8 60 4Z" stroke="currentColor" stroke-width="1.3" />
-              <circle cx="50" cy="12" r="2.2" fill="currentColor" />
-              <circle cx="70" cy="12" r="2.2" fill="currentColor" />
-            </svg>
-          </div>
-          <span class="section-eyebrow">TRANSPARENT VALUE CHAIN</span>
-          <h2 class="section-title">From Malagasy Canopy to Malaysian Roasters</h2>
-          <p class="section-sub">
-            A clear four-stage sourcing corridor connecting coffee-growing regions in Madagascar with professional
-            buyers in Malaysia.
-          </p>
-        </div>
-
-        <!-- 4-Step Photographic & Illustrated Value Chain -->
-        <div class="infographic-chain">
-          <!-- Step 1: Origin and Harvesting -->
-          <article class="chain-step chain-step-1">
-            <div class="chain-step-media">
-              <img src="assets/images/madagascar-origin-hero.jpg"
-                alt="Madagascar coffee trees bearing ripe red Robusta cherries" class="chain-step-img" loading="lazy">
-              <span class="chain-step-num">01</span>
-              <span class="chain-region-tag">Madagascar Origin</span>
-            </div>
-            <div class="chain-step-body">
-              <div class="step-badge">ORIGIN</div>
-              <h3 class="step-title">Origin &amp; Harvesting</h3>
-              <p class="step-desc">
-                Green Robusta cherries are harvested by partner producers across Mananjary, Sambirano and Masomeloka.
-              </p>
-              <div class="step-pill">Malagasy Producers &amp; Terroir</div>
-            </div>
-            <div class="chain-step-arrow" aria-hidden="true">&rarr;</div>
-          </article>
-
-          <!-- Step 2: Processing and Quality Control -->
-          <article class="chain-step chain-step-2">
-            <div class="chain-step-media">
-              <img src="assets/images/madagascar-coffee-terroir.jpg"
-                alt="Malagasy coffee cherries and beans drying on raised bamboo beds" class="chain-step-img"
-                loading="lazy">
-              <span class="chain-step-num">02</span>
-              <span class="chain-region-tag">Post-Harvest</span>
-            </div>
-            <div class="chain-step-body">
-              <div class="step-badge">PREPARATION</div>
-              <h3 class="step-title">Processing &amp; Quality Control</h3>
-              <p class="step-desc">
-                Beans are dried, sorted, and checked at origin according to agreed quality specifications.
-              </p>
-              <div class="step-pill">Natural, Washed &amp; Honey Lots</div>
-            </div>
-            <div class="chain-step-arrow" aria-hidden="true">&rarr;</div>
-          </article>
-
-          <!-- Step 3: Sample Evaluation -->
-          <article class="chain-step chain-step-3">
-            <div class="chain-step-media">
-              <img src="assets/images/sourcing-evaluation.jpg"
-                alt="Professional coffee roasters cupping and evaluating coffee samples" class="chain-step-img"
-                loading="lazy">
-              <span class="chain-step-num">03</span>
-              <span class="chain-region-tag">Roaster Evaluation</span>
-            </div>
-            <div class="chain-step-body">
-              <div class="step-badge">CUPPING</div>
-              <h3 class="step-title">Sample Evaluation</h3>
-              <p class="step-desc">
-                1 kg and 5 kg samples are dispatched to Malaysian roasters for testing before larger orders.
-              </p>
-              <div class="step-pill">1 kg &amp; 5 kg Sample Options</div>
-            </div>
-            <div class="chain-step-arrow" aria-hidden="true">&rarr;</div>
-          </article>
-
-          <!-- Step 4: Delivery to Malaysia -->
-          <article class="chain-step chain-step-4">
-            <div class="chain-step-media chain-step-map-media">
-              <img src="assets/images/highland-robusta-green.jpg"
-                alt="Green Robusta coffee beans prepared for export to Malaysia" class="chain-step-img" loading="lazy">
-              <span class="chain-step-num">04</span>
-              <span class="chain-region-tag">Malaysia Delivery</span>
-            </div>
-            <div class="chain-step-body">
-              <div class="step-badge">LOGISTICS</div>
-              <h3 class="step-title">Delivery to Malaysia</h3>
-              <p class="step-desc">
-                Approved orders are shipped to buyers in Malaysia according to scheduled logistics arrangements.
-              </p>
-              <div class="step-pill">Direct Bilateral Dispatch</div>
+              <a href="equipment-demo.html?category=brewing-espresso" target="_blank" rel="noopener noreferrer"
+                class="btn btn-outline equipment-partner-cta">
+                View on Partner Website <span aria-hidden="true">&rarr;</span>
+              </a>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Section H: Simplified Single Contact Section (Terracotta & Forest Contrast) -->
-    <section class="contact-section section-terracotta-forest" id="contact">
+    <!-- Section H: Simplified Single Contact Section -->
+    <section class="contact-section contact-section-clean" id="contact">
       <div class="container">
 
-        <div class="section-header text-center">
-          <div class="botanical-ornament" aria-hidden="true">
-            <svg viewBox="0 0 120 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path d="M10 12H45M75 12H110" stroke="currentColor" stroke-width="1" stroke-linecap="round"
-                opacity="0.6" />
-              <path d="M60 4C55 8 55 16 60 20C65 16 65 8 60 4Z" stroke="currentColor" stroke-width="1.3" />
-              <circle cx="50" cy="12" r="2.2" fill="currentColor" />
-              <circle cx="70" cy="12" r="2.2" fill="currentColor" />
-            </svg>
+        <div class="contact-single-wrap">
+          <div class="contact-single-header text-center">
+            <h2 class="section-title">Contact MADECAF</h2>
+            <p class="section-sub">
+              Tell us about your coffee requirements or enquiry.
+            </p>
           </div>
-          <span class="section-eyebrow">DIRECT ENQUIRIES</span>
-          <h2 class="section-title">Start Your Coffee Sourcing Journey</h2>
-          <p class="section-sub">
-            Send us a message regarding green coffee samples, your Custom Sourcing Brief, or wholesale requirements.
-          </p>
-        </div>
 
-        <div class="contact-layout">
-
-          <!-- Simplified Single Inquiry Form (Name, Company, Email, Message) -->
-          <div class="contact-card form-card">
-            <h3 class="card-headline">Contact MADECAF</h3>
-            <p class="card-subtext">Share your contact details and enquiry below. Our team will get back to you
-              directly.</p>
-
+          <div class="contact-card form-card contact-card-centered">
             <form id="sourcingContactForm" class="b2b-form">
               <div class="form-row">
                 <div class="form-group">
@@ -1000,151 +1013,6 @@
               <div id="contactFeedback" class="form-alert" style="display:none;" role="alert"></div>
             </form>
           </div>
-
-          <!-- Direct Channels & Contact Desk -->
-          <div class="contact-sidebar">
-
-            <!-- WhatsApp Hotline Card -->
-            <div class="contact-card wa-direct-card">
-              <div class="wa-badge">DIRECT COMMUNICATION</div>
-              <h3 class="card-headline">WhatsApp Desk</h3>
-              <p class="card-subtext">
-                Direct inquiry channel connecting Malaysian coffee businesses with MADECAF origin coordinators.
-              </p>
-
-              <div class="wa-phone-display">
-                <span class="wa-number">+60 11 6080 8293</span>
-                <span class="wa-status-text">Mon &ndash; Fri (MYT 09:00 &ndash; 18:00)</span>
-              </div>
-
-              <a href="https://wa.me/601160808293?text=Hello%20MADECAF%2C%20I%20am%20a%20Malaysian%20coffee%20roaster%20interested%20in%20green%20coffee%20sourcing."
-                target="_blank" rel="noopener noreferrer" class="btn btn-wa-full" id="btnDirectWa">
-                <svg class="icon-wa-white" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path
-                    d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2M12.05 3.67C14.25 3.67 16.31 4.53 17.87 6.09C19.42 7.65 20.28 9.72 20.28 11.92C20.28 16.46 16.58 20.15 12.04 20.15C10.56 20.15 9.11 19.76 7.85 19L7.55 18.83L4.43 19.65L5.26 16.61L5.06 16.29C4.24 14.99 3.8 13.47 3.8 11.91C3.81 7.37 7.5 3.67 12.05 3.67M9.05 7.42C8.88 7.42 8.6 7.49 8.36 7.74C8.13 8 7.48 8.61 7.48 9.85C7.48 11.09 8.38 12.29 8.51 12.46C8.64 12.63 10.28 15.15 12.79 16.23C14.88 17.13 15.3 16.95 15.75 16.91C16.2 16.87 17.2 16.32 17.41 15.74C17.62 15.16 17.62 14.67 17.56 14.56C17.5 14.45 17.34 14.39 17.09 14.26C16.84 14.14 15.62 13.54 15.39 13.46C15.16 13.37 15 13.33 14.83 13.58C14.66 13.83 14.19 14.39 14.04 14.56C13.89 14.72 13.75 14.74 13.5 14.62C13.25 14.49 12.44 14.23 11.48 13.38C10.74 12.71 10.23 11.89 10.09 11.64C9.94 11.39 10.07 11.26 10.2 11.13C10.31 11.02 10.45 10.84 10.57 10.7C10.7 10.55 10.74 10.45 10.82 10.28C10.9 10.12 10.86 9.97 10.8 9.85C10.74 9.72 10.25 8.52 10.04 8.03C9.84 7.55 9.64 7.62 9.49 7.61C9.35 7.61 9.2 7.42 9.05 7.42Z" />
-                </svg>
-                <span>Chat on WhatsApp (+60 11 6080 8293)</span>
-              </a>
-            </div>
-
-            <!-- Email & Direct Offices -->
-            <div class="contact-card info-card">
-              <h4 class="info-title">Corporate Sourcing Desk</h4>
-              <ul class="info-list">
-                <li>
-                  <span class="info-label">Official Email:</span>
-                  <a href="mailto:sourcing@madecaf.com" class="info-val info-link">sourcing@madecaf.com</a>
-                </li>
-                <li>
-                  <span class="info-label">Malaysian Desk:</span>
-                  <span class="info-val">Level 28, The Exchange 106, Lingkaran TRX, 55188 Kuala Lumpur, Malaysia</span>
-                </li>
-                <li>
-                  <span class="info-label">Madagascar Logistics:</span>
-                  <span class="info-val">Rue Rainandriamampandry, Antananarivo 101, Madagascar</span>
-                </li>
-                <li>
-                  <span class="info-label">Operating Hours:</span>
-                  <span class="info-val">Monday &ndash; Friday, 09:00 &ndash; 18:00 (MYT)</span>
-                </li>
-              </ul>
-            </div>
-
-          </div>
-
-        </div>
-
-      </div>
-    </section>
-
-    <!-- Section I: Déclaration IA & Transparence (Section & Modales Légales) -->
-    <section class="transparency-section" id="transparency">
-      <div class="container">
-
-        <div class="section-header text-center">
-          <span class="section-eyebrow">TRANSPARENCY &amp; ETHICS</span>
-          <h2 class="section-title">Artificial Intelligence Disclosure</h2>
-          <p class="section-sub">
-            In accordance with digital business governance standards, MADECAF documents all automated and generative
-            artificial intelligence tools utilized across platform design, digital assets, and customer matching.
-          </p>
-        </div>
-
-        <!-- AI Governance Table -->
-        <div class="transparency-table-wrap">
-          <table class="ai-table">
-            <thead>
-              <tr>
-                <th scope="col">AI System / Component</th>
-                <th scope="col">Underlying Technology</th>
-                <th scope="col">Business Purpose &amp; Value</th>
-                <th scope="col">Human Oversight &amp; Verification</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td><strong>Platform Architecture &amp; Copy</strong></td>
-                <td>Large Language Models (LLM)</td>
-                <td>Structuring B2B value proposition, technical SCA sensory terminology, and bilingual Malaysian coffee
-                  context.</td>
-                <td><span class="tag-verified">Verified</span> Validated by certified coffee cuppers and international
-                  supply chain specialists.</td>
-              </tr>
-              <tr>
-                <td><strong>Apple Cinema Engine</strong></td>
-                <td>HTML5 Mathematical Vector Canvas</td>
-                <td>Interactive dynamic simulation of harvest altitudes, maritime coordinates, and cupping spectra
-                  without bulky media bandwidth.</td>
-                <td><span class="tag-verified">Audited</span> Code audited for 60fps mobile responsiveness and zero
-                  third-party telemetry.</td>
-              </tr>
-              <tr>
-                <td><strong>Flavor Matchmaker Engine</strong></td>
-                <td>Deterministic Sensory Vector Matrix</td>
-                <td>Recommending appropriate screen sizes, roast levels, and terroir lots to Malaysian cafés based on
-                  flavor desires.</td>
-                <td><span class="tag-verified">Calibrated</span> Direct correlation with actual physical SCA cupping
-                  scorecards from Madagascar.</td>
-              </tr>
-              <tr>
-                <td><strong>Commercial Contracts &amp; Logistics</strong></td>
-                <td>Automated Order Generation</td>
-                <td>Instant B2B invoice generation and real-time WhatsApp payload formatting for frictionless sample
-                  quotes.</td>
-                <td><span class="tag-verified">Manual Sign-off</span> Every physical sample dispatch requires direct
-                  human inspection at origin.</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-
-        <!-- Governance Policy Cards -->
-        <div class="legal-links-row">
-          <button class="btn-legal-modal" data-modal="modalPrivacy">
-            <svg viewBox="0 0 20 20" fill="currentColor" class="legal-icon" aria-hidden="true">
-              <path fill-rule="evenodd"
-                d="M10 2a1 1 0 00-1 1v1a1 1 0 002 0V3a1 1 0 00-1-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z"
-                clip-rule="evenodd" />
-            </svg>
-            Privacy Policy &amp; Data Ethics
-          </button>
-          <button class="btn-legal-modal" data-modal="modalTerms">
-            <svg viewBox="0 0 20 20" fill="currentColor" class="legal-icon" aria-hidden="true">
-              <path fill-rule="evenodd"
-                d="M4 4a2 2 0 012-2h4.586A2 2 0 0112 2.586L15.414 6A2 2 0 0116 7.414V16a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 6a1 1 0 011-1h6a1 1 0 110 2H7a1 1 0 01-1-1zm1 3a1 1 0 100 2h6a1 1 0 100-2H7z"
-                clip-rule="evenodd" />
-            </svg>
-            Terms of Sourcing &amp; Air Freight
-          </button>
-          <button class="btn-legal-modal" data-modal="modalSamples">
-            <svg viewBox="0 0 20 20" fill="currentColor" class="legal-icon" aria-hidden="true">
-              <path d="M9 2a1 1 0 000 2h2a1 1 0 100-2H9z" />
-              <path fill-rule="evenodd"
-                d="M4 5a2 2 0 012-2 3 3 0 003 3h2a3 3 0 003-3 2 2 0 012 2v11a2 2 0 01-2 2H6a2 2 0 01-2-2V5zm3 4a1 1 0 000 2h.01a1 1 0 100-2H7zm3 0a1 1 0 000 2h3a1 1 0 100-2h-3zm-3 4a1 1 0 100 2h.01a1 1 0 100-2H7zm3 0a1 1 0 100 2h3a1 1 0 100-2h-3z"
-                clip-rule="evenodd" />
-            </svg>
-            Sample &amp; Cupping Guarantee
-          </button>
         </div>
 
       </div>
@@ -1168,41 +1036,10 @@
         </div>
       </div>
 
-      <!-- Top Columns: 4 Defined Columns -->
-      <div class="footer-grid">
+      <!-- Minimalist Footer Columns: BUSINESS POLICIES & FEEDBACK only -->
+      <div class="footer-grid footer-grid-simplified">
 
-        <!-- Column 1: OUR COFFEE -->
-        <div class="footer-col">
-          <h4 class="footer-heading">OUR COFFEE</h4>
-          <ul class="footer-links">
-            <li><a href="#product-p1">Highland Robusta</a></li>
-            <li><a href="#product-p2">Select Robusta</a></li>
-            <li><a href="#product-p3">Signature Robusta</a></li>
-          </ul>
-        </div>
-
-        <!-- Column 2: FOR ROASTERS -->
-        <div class="footer-col">
-          <h4 class="footer-heading">FOR ROASTERS</h4>
-          <ul class="footer-links">
-            <li><a href="#embeddedMatchmaker">Coffee Matchmaker</a></li>
-            <li><a href="#serviceSourcingCard">Personalised Coffee Sourcing</a></li>
-            <li><a href="#catalogue">Sample &amp; Pilot Orders</a></li>
-            <li><a href="#contact">Wholesale Enquiries</a></li>
-          </ul>
-        </div>
-
-        <!-- Column 3: MADECAF -->
-        <div class="footer-col">
-          <h4 class="footer-heading">MADECAF</h4>
-          <ul class="footer-links">
-            <li><a href="#about">About Us</a></li>
-            <li><a href="#model">Our Value Chain</a></li>
-            <li><a href="#contact">Contact Us</a></li>
-          </ul>
-        </div>
-
-        <!-- Column 4: BUSINESS POLICIES -->
+        <!-- Column 1: BUSINESS POLICIES -->
         <div class="footer-col">
           <h4 class="footer-heading">BUSINESS POLICIES</h4>
           <ul class="footer-links">
@@ -1212,6 +1049,21 @@
             <li><button type="button" class="footer-link-btn" data-modal="modalDelivery">Delivery Policy</button></li>
             <li><button type="button" class="footer-link-btn" data-modal="modalRefund">Refund &amp; Cancellation
                 Policy</button></li>
+            <li><button type="button" class="footer-link-btn" data-modal="modalAiDisclosure">AI Use &amp;
+                Disclosure</button></li>
+          </ul>
+        </div>
+
+        <!-- Column 2: FEEDBACK -->
+        <div class="footer-col">
+          <h4 class="footer-heading">FEEDBACK</h4>
+          <ul class="footer-links">
+            <li>
+              <button type="button" class="footer-feedback-btn" id="btnOpenFeedback" data-modal="modalFeedback">
+                <span>Share Your Feedback</span>
+                <span class="feedback-btn-arrow" aria-hidden="true">&rarr;</span>
+              </button>
+            </li>
           </ul>
         </div>
 
@@ -1220,18 +1072,9 @@
       <!-- Bottom Disclaimer & Copyright -->
       <div class="footer-bottom">
         <p class="copyright-text">
-          &copy; 2026 MADECAF. All rights reserved. Academic project &mdash; Green coffee sourcing between Madagascar
+          &copy; 2026 MADECAF. All rights reserved. Academic project: green coffee sourcing between Madagascar
           and Malaysia.
         </p>
-        <div class="footer-bottom-links">
-          <button class="footer-link-btn" data-modal="modalPrivacy">Privacy Policy</button>
-          <span class="sep">|</span>
-          <button class="footer-link-btn" data-modal="modalTerms">Terms &amp; Conditions</button>
-          <span class="sep">|</span>
-          <button class="footer-link-btn" data-modal="modalDelivery">Delivery Policy</button>
-          <span class="sep">|</span>
-          <button class="footer-link-btn" data-modal="modalRefund">Refund &amp; Cancellation Policy</button>
-        </div>
       </div>
   </footer>
 
@@ -1268,19 +1111,6 @@
       <div class="cart-items-container" id="cartItemsList">
         <!-- Items dynamically populated via main.js -->
       </div>
-
-      <!-- Promo Code Module -->
-      <div class="promo-code-wrap">
-        <div class="promo-input-group">
-          <input type="text" id="promoInput" class="promo-input" placeholder="Promo code (e.g. WELCOME15)"
-            aria-label="Promo code">
-          <button type="button" class="btn btn-apply-promo" id="btnApplyPromo">Apply</button>
-        </div>
-        <div id="promoFeedback" class="promo-feedback" style="display: none;"></div>
-        <div class="promo-tips">
-          <span>Available B2B Codes: <code>WELCOME15</code> (-15%), <code>MADAGASCAR</code> (-10%)</span>
-        </div>
-      </div>
     </div>
 
     <!-- Cart Footer & Price Summary -->
@@ -1288,10 +1118,6 @@
       <div class="summary-line">
         <span class="sum-label">Subtotal</span>
         <span class="sum-val" id="cartSubtotal">RM 0.00</span>
-      </div>
-      <div class="summary-line discount-line" id="discountRow" style="display: none;">
-        <span class="sum-label">Promotional Discount (<span id="discountCodeName"></span>)</span>
-        <span class="sum-val sum-discount" id="cartDiscount">-RM 0.00</span>
       </div>
       <div class="summary-line">
         <span class="sum-label">Expedited Air Freight (Malaysia)</span>
@@ -1381,47 +1207,43 @@
     </div>
   </div>
 
-  <!-- Modal: Equipment Affiliate Partner Slot Modal -->
-  <div class="modal-overlay" id="modalEquipmentAffiliate" role="dialog" aria-modal="true"
-    aria-labelledby="equipmentModalTitle" aria-hidden="true">
-    <div class="modal-card">
+  <!-- Modal: Share Your Feedback -->
+  <div class="modal-overlay" id="modalFeedback" role="dialog" aria-modal="true" aria-labelledby="feedbackModalTitle"
+    aria-hidden="true">
+    <div class="modal-card modal-compact">
       <div class="modal-header">
-        <div>
-          <span class="modal-eyebrow">EQUIPMENT PARTNERS</span>
-          <h3 class="modal-title" id="equipmentModalTitle">Coffee Equipment &amp; Accessories</h3>
-        </div>
-        <button class="modal-close" data-close-modal aria-label="Close modal">&times;</button>
+        <h3 class="modal-title" id="feedbackModalTitle">Share Your Feedback</h3>
+        <button type="button" class="modal-close" data-close-modal aria-label="Close modal">&times;</button>
       </div>
       <div class="modal-body">
         <p class="modal-sub">
-          Explore coffee equipment and accessories from selected partner brands to support your coffee preparation and
-          roasting needs.
+          We welcome your thoughts to help improve the MADECAF platform.
         </p>
 
-        <div
-          style="background: #F9F7F3; border: 1px dashed var(--c-earth-warm); border-radius: var(--radius-md); padding: 1.25rem; margin-bottom: 1.25rem;">
-          <div style="font-weight: 700; color: var(--c-botanical); font-size: 0.95rem; margin-bottom: 0.4rem;">
-            Partner Integration Slot
+        <form id="siteFeedbackForm" class="b2b-form">
+          <div class="form-group">
+            <label for="feedbackName">Name <span class="label-optional">(Optional)</span></label>
+            <input type="text" id="feedbackName" class="form-input" placeholder="Your name">
           </div>
-          <p style="font-size: 0.85rem; color: var(--c-muted-text); line-height: 1.5; margin-bottom: 0.6rem;">
-            This slot is designated for affiliate partner store redirection. Prices are set by the partner and displayed
-            on the partner's website. MADECAF may earn affiliate commissions from qualifying purchases through affiliate
-            links.
-          </p>
-          <div
-            style="font-family: var(--font-mono); font-size: 0.75rem; background: rgba(54,63,50,0.08); padding: 0.35rem 0.65rem; border-radius: 4px; color: var(--c-botanical);">
-            Slot Identifier: <code>#affiliate-equipment-partner</code> (Configurable for partner domain)
-          </div>
-        </div>
 
-        <div class="modal-actions">
-          <a href="#contact" class="btn btn-primary btn-block" data-close-modal>
-            Inquire About Recommended Equipment
-          </a>
-          <button type="button" class="btn btn-outline btn-block" data-close-modal>
-            Close
-          </button>
-        </div>
+          <div class="form-group">
+            <label for="feedbackEmail">Email <span class="label-optional">(Optional)</span></label>
+            <input type="email" id="feedbackEmail" class="form-input" placeholder="you@company.com">
+          </div>
+
+          <div class="form-group">
+            <label for="feedbackMessage">Feedback Message *</label>
+            <textarea id="feedbackMessage" rows="4" class="form-input"
+              placeholder="Share your comments or suggestions..." required></textarea>
+          </div>
+
+          <div class="modal-actions modal-compact-actions">
+            <button type="submit" class="btn btn-primary btn-block">Submit</button>
+            <button type="button" class="btn btn-outline btn-block" data-close-modal>Close</button>
+          </div>
+
+          <div id="siteFeedbackAlert" class="form-alert" style="display:none;" role="alert"></div>
+        </form>
       </div>
     </div>
   </div>
@@ -1574,11 +1396,42 @@
     </div>
   </div>
 
+  <!-- Legal Modal 5: AI Use & Disclosure -->
+  <div class="modal-overlay" id="modalAiDisclosure" role="dialog" aria-modal="true" aria-labelledby="aiDisclosureTitle"
+    aria-hidden="true">
+    <div class="modal-card modal-compact modal-ai-policy">
+      <div class="modal-header">
+        <h3 class="modal-title" id="aiDisclosureTitle">AI Use &amp; Disclosure</h3>
+        <button type="button" class="modal-close" data-close-modal aria-label="Close modal">&times;</button>
+      </div>
+      <div class="modal-body legal-text-content">
+        <p>
+          In the interest of transparency, artificial intelligence tools contributed to the design of this website and
+          the preparation of certain content elements for MADECAF.
+        </p>
+
+        <h4>Tools Used</h4>
+        <p>
+          <strong>ChatGPT (OpenAI):</strong> assistance with writing, structuring content, exploring platform features,
+          and preparing certain communication elements.
+        </p>
+        <p>
+          <strong>Antigravity:</strong> assistance with web development and creating the website.
+        </p>
+
+        <p style="margin-top: 0.85rem;">
+          AI tools are not used to evaluate coffee quality, perform cupping, or guarantee coffee characteristics.
+          Preferences selected in the Coffee Matchmaker simply organise buyer requirements for commercial discussion.
+        </p>
+      </div>
+    </div>
+  </div>
+
   <!-- Toast Notification System -->
   <div class="toast-container" id="toastContainer" aria-live="polite"></div>
 
   <!-- Core JavaScript -->
-  <script src="assets/js/main.js"></script>
+  <script src="assets/js/main.js?v=2"></script>
 </body>
 
 </html>

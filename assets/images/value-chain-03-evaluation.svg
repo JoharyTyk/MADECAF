@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 200" fill="none">
+  <!-- Soft Warm Organic Backdrop Halo -->
+  <ellipse cx="130" cy="108" rx="92" ry="72" fill="#EAE0CE" opacity="0.72"/>
+  <ellipse cx="130" cy="166" rx="88" ry="12" fill="#D8CAB2" opacity="0.55"/>
+
+  <!-- Sample Evaluation Table Surface -->
+  <line x1="36" y1="160" x2="224" y2="160" stroke="#583B2A" stroke-width="2" stroke-linecap="round" opacity="0.45"/>
+
+  <!-- Kraft 1 kg / 5 kg Sample Pouch (Left) -->
+  <path d="M48 64 L106 64 L112 156 C112 159 109 162 106 162 L48 162 C45 162 42 159 42 156 Z" fill="#C7AD8C" stroke="#583B2A" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M48 64 L52 50 L102 50 L106 64 Z" fill="#B5936B" stroke="#583B2A" stroke-width="2" stroke-linejoin="round"/>
+  <line x1="48" y1="74" x2="106" y2="74" stroke="#583B2A" stroke-width="1.4" stroke-dasharray="3 3" opacity="0.55"/>
+  <!-- Deep Forest Label on Pouch -->
+  <rect x="54" y="88" width="46" height="46" rx="4" fill="#243220"/>
+  <rect x="58" y="92" width="38" height="38" rx="2" fill="none" stroke="#C8A464" stroke-width="1" opacity="0.8"/>
+  <!-- Botanical Coffee Leaf Emblem on Label -->
+  <path d="M77 101 C71 107 71 116 77 122 C83 116 83 107 77 101 Z" fill="#C8A464"/>
+  <line x1="77" y1="103" x2="77" y2="120" stroke="#243220" stroke-width="1.2"/>
+
+  <!-- Green Bean Sample Tray (Center) -->
+  <path d="M114 134 L168 134 L162 158 L120 158 Z" fill="#583B2A" stroke="#243220" stroke-width="1.8" stroke-linejoin="round"/>
+  <ellipse cx="141" cy="134" rx="27" ry="7" fill="#FAF6F0" stroke="#583B2A" stroke-width="1.8"/>
+  <!-- Unroasted Green Beans in Tray -->
+  <ellipse cx="131" cy="133" rx="5.2" ry="3.2" transform="rotate(-12 131 133)" fill="#8E9B7B" stroke="#243220" stroke-width="1"/>
+  <ellipse cx="142" cy="131" rx="5.5" ry="3.3" transform="rotate(8 142 131)" fill="#A4AA91" stroke="#243220" stroke-width="1"/>
+  <ellipse cx="152" cy="133" rx="5" ry="3.1" transform="rotate(-15 152 133)" fill="#7E8D6A" stroke="#243220" stroke-width="1"/>
+  <ellipse cx="138" cy="136" rx="5" ry="3" fill="#7E8D6A" stroke="#243220" stroke-width="1"/>
+
+  <!-- Specialty Cupping Bowl (Right) -->
+  <path d="M166 116 C166 144 178 160 196 160 C214 160 226 144 226 116 Z" fill="#96452E" stroke="#583B2A" stroke-width="2.2" stroke-linejoin="round"/>
+  <ellipse cx="196" cy="116" rx="30" ry="7.5" fill="#FAF6F0" stroke="#583B2A" stroke-width="2"/>
+  <ellipse cx="196" cy="116" rx="23" ry="4.5" fill="#583B2A"/>
+  <!-- Delicate Aroma Wisps -->
+  <path d="M186 102 C182 92 190 84 186 74" stroke="#C8A464" stroke-width="1.8" stroke-linecap="round" opacity="0.8"/>
+  <path d="M198 99 C194 87 204 78 199 66" stroke="#96452E" stroke-width="1.8" stroke-linecap="round" opacity="0.65"/>
+  <path d="M210 103 C207 94 214 86 210 78" stroke="#C8A464" stroke-width="1.5" stroke-linecap="round" opacity="0.7"/>
+
+  <!-- Brass/Gold Cupping Spoon Resting Across Foreground -->
+  <path d="M126 98 L174 80" stroke="#C8A464" stroke-width="3.2" stroke-linecap="round"/>
+  <ellipse cx="122" cy="100" rx="10" ry="6.5" transform="rotate(-20 122 100)" fill="#F2D294" stroke="#96452E" stroke-width="1.6"/>
+  <ellipse cx="122" cy="100" rx="6" ry="3.5" transform="rotate(-20 122 100)" fill="#C8A464" opacity="0.5"/>
+</svg>

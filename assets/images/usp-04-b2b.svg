@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 96" fill="none">
+  <!-- B2B Solutions: Sample Pouch & Export Sack Connected by Bilateral Line -->
+  <!-- Sample Pouch -->
+  <path d="M24 38 L52 38 L55 76 L21 76 Z" fill="#F0ECE3" stroke="#114228" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M24 38 L27 29 L49 29 L52 38 Z" fill="#FFFFFF" stroke="#114228" stroke-width="1.5" stroke-linejoin="round"/>
+  <rect x="30" y="48" width="16" height="16" fill="#114228" opacity="0.16" stroke="#114228" stroke-width="1.2"/>
+  <circle cx="38" cy="56" r="2.5" fill="#7A1F2B"/>
+  <!-- Export Jute Bag -->
+  <path d="M68 42 C64 48 63 62 65 76 L95 76 C97 62 96 48 92 42 Z" fill="#114228" opacity="0.12" stroke="#114228" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M71 42 L68 33 C74 36 86 36 92 33 L89 42 Z" fill="#F0ECE3" stroke="#114228" stroke-width="1.5" stroke-linejoin="round"/>
+  <line x1="68" y1="42" x2="92" y2="42" stroke="#7A1F2B" stroke-width="2.2"/>
+  <!-- Bilateral Connection Arc -->
+  <path d="M38 22 Q60 10 80 25" stroke="#7A1F2B" stroke-width="1.4" stroke-dasharray="3 3" stroke-linecap="round"/>
+  <polyline points="76 20 81 26 74 27" stroke="#7A1F2B" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

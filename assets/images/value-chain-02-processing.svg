@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 200" fill="none">
+  <!-- Soft Warm Organic Backdrop Halo -->
+  <ellipse cx="130" cy="108" rx="92" ry="72" fill="#EAE0CE" opacity="0.72"/>
+  <ellipse cx="130" cy="168" rx="88" ry="11" fill="#D8CAB2" opacity="0.55"/>
+
+  <!-- Warm Sun & Subtle Rays -->
+  <circle cx="202" cy="40" r="14" fill="#C8A464" opacity="0.32"/>
+  <circle cx="202" cy="40" r="7.5" fill="#C8A464" opacity="0.82"/>
+  <path d="M202 18 V22 M202 58 V62 M180 40 H184 M220 40 H224 M186 24 L189 27 M215 53 L218 56 M218 24 L215 27 M189 53 L186 56" stroke="#C8A464" stroke-width="1.5" stroke-linecap="round" opacity="0.7"/>
+
+  <!-- Raised Bamboo Drying Table Posts -->
+  <path d="M56 122 L56 166 M192 122 L192 166 M84 114 L84 156 M164 114 L164 156" stroke="#583B2A" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="M56 146 L192 146" stroke="#583B2A" stroke-width="2" opacity="0.6"/>
+
+  <!-- Perspective Raised Bamboo Drying Bed -->
+  <polygon points="36,118 72,82 216,82 184,118" fill="#C7AD8C" stroke="#583B2A" stroke-width="2.2" stroke-linejoin="round"/>
+  <polygon points="36,118 184,118 184,126 36,126" fill="#A68761" stroke="#583B2A" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="184,118 216,82 216,90 184,126" fill="#8A6C49" stroke="#583B2A" stroke-width="2" stroke-linejoin="round"/>
+
+  <!-- Bamboo Mesh Lines -->
+  <path d="M54 100 H200 M45 109 H192 M63 91 H208" stroke="#583B2A" stroke-width="1" opacity="0.35"/>
+
+  <!-- Unroasted Green Robusta Beans & Drying Cherries on Bed -->
+  <g stroke="#243220" stroke-width="1.2">
+    <ellipse cx="82" cy="96" rx="7" ry="4.5" transform="rotate(-14 82 96)" fill="#8E9B7B"/>
+    <path d="M77 97 Q82 94 87 95" stroke="#243220" stroke-width="1"/>
+    <ellipse cx="100" cy="92" rx="7" ry="4.5" transform="rotate(10 100 92)" fill="#A4AA91"/>
+    <path d="M95 92 Q100 94 105 92" stroke="#243220" stroke-width="1"/>
+    <ellipse cx="118" cy="98" rx="7" ry="4.5" transform="rotate(-8 118 98)" fill="#8E9B7B"/>
+    <path d="M113 98 Q118 96 123 98" stroke="#243220" stroke-width="1"/>
+    <ellipse cx="92" cy="107" rx="7.2" ry="4.6" transform="rotate(16 92 107)" fill="#A4AA91"/>
+    <path d="M87 106 Q92 109 97 107" stroke="#243220" stroke-width="1"/>
+    <ellipse cx="112" cy="109" rx="7" ry="4.5" transform="rotate(-18 112 109)" fill="#7E8D6A"/>
+    <path d="M107 110 Q112 107 117 108" stroke="#243220" stroke-width="1"/>
+    <ellipse cx="136" cy="94" rx="7" ry="4.5" transform="rotate(12 136 94)" fill="#A4AA91"/>
+    <path d="M131 94 Q136 96 141 94" stroke="#243220" stroke-width="1"/>
+  </g>
+
+  <!-- Terracotta Drying Cherries on Right Side of Bed -->
+  <circle cx="158" cy="94" r="5" fill="#96452E"/>
+  <circle cx="171" cy="92" r="4.8" fill="#B55D43"/>
+  <circle cx="164" cy="103" r="5" fill="#7A3521"/>
+  <circle cx="178" cy="101" r="4.8" fill="#96452E"/>
+  <circle cx="148" cy="106" r="4.8" fill="#B55D43"/>
+
+  <!-- Precision Brass/Gold Quality Calibration Sieve (Screen Grading) -->
+  <circle cx="178" cy="144" r="24" fill="#FAF6F0" stroke="#C8A464" stroke-width="3.2"/>
+  <circle cx="178" cy="144" r="19" fill="none" stroke="#583B2A" stroke-width="1.2" stroke-dasharray="2.5 2.5"/>
+  <!-- Calibrated Green Beans Inside Sieve -->
+  <ellipse cx="172" cy="140" rx="5.5" ry="3.8" transform="rotate(-22 172 140)" fill="#7E8D6A" stroke="#243220" stroke-width="1.1"/>
+  <ellipse cx="184" cy="142" rx="5.5" ry="3.8" transform="rotate(18 184 142)" fill="#A4AA91" stroke="#243220" stroke-width="1.1"/>
+  <ellipse cx="177" cy="151" rx="5.5" ry="3.8" transform="rotate(-6 177 151)" fill="#8E9B7B" stroke="#243220" stroke-width="1.1"/>
+
+  <!-- Botanical Accent Leaves Left -->
+  <path d="M44 76 C30 58 34 38 56 38 C68 50 64 68 44 76 Z" fill="#243220"/>
+  <path d="M45 74 C49 60 52 48 55 40" stroke="#C8A464" stroke-width="1" opacity="0.75"/>
+  <path d="M56 78 C64 60 82 54 94 64 C84 78 68 82 56 78 Z" fill="#363F32"/>
+</svg>

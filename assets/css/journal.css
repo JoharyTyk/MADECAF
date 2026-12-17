@@ -1,0 +1,369 @@
+/* ==========================================================================
+   THE MADECAF JOURNAL — EDITORIAL MAGAZINE HOME STYLESHEET (.jnl-*)
+   Palette: Warm Ivory (#F6F2EA), Deep Botanical Green (#0E2D1E / #133A27),
+            Roasted Coffee Brown (#231811 / #4A3326), Terracotta (#B55A3C)
+   ========================================================================== */
+
+.jnl-wrap {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+/* --- 1. Warm Editorial Masthead / Opening Spread --- */
+.jnl-masthead {
+  background-color: #F6F2EA;
+  padding: 1.25rem 0 2.5rem;
+  border-bottom: 1px solid rgba(19, 58, 39, 0.10);
+}
+
+.jnl-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 0.85rem;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid rgba(19, 58, 39, 0.12);
+}
+
+.jnl-back-link {
+  font-size: 0.83rem;
+  font-weight: 600;
+  color: #133A27;
+  transition: color 0.2s ease;
+}
+
+.jnl-back-link:hover {
+  color: #B55A3C;
+}
+
+.jnl-edition-note {
+  font-family: var(--font-editorial, 'Playfair Display', Georgia, serif);
+  font-style: italic;
+  font-size: 0.88rem;
+  color: #5C4033;
+}
+
+.jnl-opener-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 2.5rem;
+  align-items: center;
+}
+
+.jnl-title {
+  font-family: var(--font-editorial, 'Playfair Display', Georgia, serif);
+  font-size: clamp(1.85rem, 3.1vw, 2.55rem);
+  font-weight: 600;
+  line-height: 1.08;
+  letter-spacing: -0.015em;
+  color: #133A27;
+  margin: 0 0 0.6rem;
+}
+
+.jnl-subtitle {
+  font-family: var(--font-editorial, 'Playfair Display', Georgia, serif);
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(1.02rem, 1.45vw, 1.22rem);
+  line-height: 1.38;
+  color: #5C4033;
+  margin: 0 0 1rem;
+}
+
+.jnl-rule {
+  width: 40px;
+  height: 2px;
+  background-color: #B55A3C;
+  margin-bottom: 0.95rem;
+}
+
+.jnl-intro {
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: #2C3D33;
+  max-width: 54ch;
+  margin: 0;
+}
+
+.jnl-figure {
+  margin: 0;
+}
+
+.jnl-img-frame {
+  overflow: hidden;
+  border-radius: 2px;
+  background-color: #E6DDD0;
+}
+
+.jnl-img-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.jnl-opener-frame {
+  height: 250px;
+}
+
+.jnl-caption {
+  margin-top: 0.5rem;
+  font-size: 0.78rem;
+  line-height: 1.45;
+  color: #57665C;
+}
+
+/* --- 2. Lead Editorial Feature (Article 01 — Asymmetric Landscape Spread) --- */
+.jnl-feature-band {
+  background-color: #FCFBF8;
+  padding: 3rem 0;
+}
+
+.jnl-lead-article {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 2.75rem;
+  align-items: center;
+}
+
+.jnl-lead-media-link {
+  display: block;
+}
+
+.jnl-lead-frame {
+  height: 275px;
+}
+
+.jnl-lead-media-link:hover .jnl-img-frame img,
+.jnl-second-media-link:hover .jnl-img-frame img {
+  transform: scale(1.03);
+}
+
+.jnl-folio {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.85rem;
+  font-family: var(--font-editorial, 'Playfair Display', Georgia, serif);
+  font-style: italic;
+  font-size: 0.92rem;
+  color: #B55A3C;
+}
+
+.jnl-folio-line {
+  width: 28px;
+  height: 1px;
+  background-color: rgba(181, 90, 60, 0.45);
+}
+
+.jnl-article-heading {
+  font-family: var(--font-editorial, 'Playfair Display', Georgia, serif);
+  font-size: clamp(1.48rem, 2.2vw, 1.9rem);
+  font-weight: 600;
+  line-height: 1.16;
+  color: #133A27;
+  margin: 0 0 0.45rem;
+}
+
+.jnl-article-heading a {
+  color: inherit;
+  transition: color 0.2s ease;
+}
+
+.jnl-article-heading a:hover {
+  color: #B55A3C;
+}
+
+.jnl-article-deck {
+  font-family: var(--font-editorial, 'Playfair Display', Georgia, serif);
+  font-style: italic;
+  font-size: 1.04rem;
+  line-height: 1.45;
+  color: #5C4033;
+  margin: 0 0 1.15rem;
+}
+
+.jnl-article-excerpt {
+  font-size: 0.96rem;
+  line-height: 1.74;
+  color: #2B3B31;
+  margin: 0 0 1.55rem;
+}
+
+.jnl-read-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #133A27;
+  padding-bottom: 0.25rem;
+  border-bottom: 1.5px solid #B55A3C;
+  transition: color 0.2s ease, gap 0.2s ease, border-color 0.2s ease;
+}
+
+.jnl-read-cta:hover {
+  color: #B55A3C;
+  gap: 0.72rem;
+}
+
+/* --- 3. Warm Coffee-Brown Editorial Interlude --- */
+.jnl-interlude {
+  background-color: #231811;
+  color: #F6F2EA;
+  padding: 2rem 0;
+}
+
+.jnl-interlude-inner {
+  max-width: 740px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.jnl-interlude-quote {
+  font-family: var(--font-editorial, 'Playfair Display', Georgia, serif);
+  font-style: italic;
+  font-size: clamp(1.06rem, 1.65vw, 1.28rem);
+  line-height: 1.5;
+  color: #F6F2EA;
+  margin: 0;
+}
+
+.jnl-interlude-mark {
+  display: inline-block;
+  width: 32px;
+  height: 1.5px;
+  background-color: #E5BC54;
+  margin-bottom: 0.7rem;
+}
+
+/* --- 4. Second Feature (Article 02 — Reversed Asymmetric Portrait Composition) --- */
+.jnl-second-band {
+  background-color: #F6F2EA;
+  padding: 3rem 0;
+}
+
+.jnl-second-article {
+  display: grid;
+  grid-template-columns: 1.15fr 0.75fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.jnl-second-frame {
+  height: 305px;
+}
+
+.jnl-methods-strip {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+  padding: 1.15rem 0;
+  margin: 0 0 1.6rem;
+  border-top: 1px solid rgba(19, 58, 39, 0.14);
+  border-bottom: 1px solid rgba(19, 58, 39, 0.14);
+}
+
+.jnl-method-name {
+  display: block;
+  font-family: var(--font-editorial, 'Playfair Display', Georgia, serif);
+  font-size: 1.02rem;
+  font-weight: 600;
+  color: #133A27;
+  margin-bottom: 0.2rem;
+}
+
+.jnl-method-note {
+  display: block;
+  font-size: 0.81rem;
+  line-height: 1.48;
+  color: #4D5E53;
+}
+
+/* --- 5. Closing Botanical Invitation --- */
+.jnl-closing {
+  background-color: #0E2D1E;
+  color: #F6F2EA;
+  padding: 2.4rem 0;
+}
+
+.jnl-closing-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.75rem;
+  flex-wrap: wrap;
+}
+
+.jnl-closing-title {
+  font-family: var(--font-editorial, 'Playfair Display', Georgia, serif);
+  font-size: clamp(1.3rem, 2vw, 1.65rem);
+  font-weight: 600;
+  color: #FFFFFF;
+  margin: 0 0 0.35rem;
+}
+
+.jnl-closing-sub {
+  font-size: 0.94rem;
+  line-height: 1.6;
+  color: rgba(246, 242, 234, 0.82);
+  max-width: 52ch;
+  margin: 0;
+}
+
+/* --- Responsive Breakpoints --- */
+@media (max-width: 960px) {
+  .jnl-opener-grid,
+  .jnl-lead-article,
+  .jnl-second-article {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .jnl-second-media {
+    order: -1;
+  }
+
+  .jnl-lead-frame {
+    height: 290px;
+  }
+
+  .jnl-second-frame {
+    height: 320px;
+  }
+}
+
+@media (max-width: 640px) {
+  .jnl-masthead {
+    padding: 1.15rem 0 2.5rem;
+  }
+
+  .jnl-topbar {
+    margin-bottom: 1.4rem;
+  }
+
+  .jnl-feature-band,
+  .jnl-second-band {
+    padding: 2.85rem 0;
+  }
+
+  .jnl-opener-frame,
+  .jnl-lead-frame {
+    height: 235px;
+  }
+
+  .jnl-second-frame {
+    height: 265px;
+  }
+
+  .jnl-methods-strip {
+    grid-template-columns: 1fr;
+    gap: 0.85rem;
+  }
+
+  .jnl-closing {
+    padding: 2.5rem 0;
+  }
+}
